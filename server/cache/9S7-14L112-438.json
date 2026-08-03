@@ -1,0 +1,25 @@
+{
+  "sku": "9S7-14L112-438",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "9S7-14L112-438",
+    "Marca": "MSI",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Notebook MSI Modern 14 H D2RMG Intel Core 7 240H 14 16GB DDR4 512GB NVMe W11 Home",
+    "Procesador": "Intel Core 7 240H",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "Full HD (1920x1200)",
+    "Memoria Ram": "16 GB DDR4-3200 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel UHD Graphics"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 9S7-14L112-438 | Marca: MSI | Linea: NOTEBOOKS CONSUMO | Detalles: Notebook MSI Modern 14 H D2RMG Intel Core 7 240H 14 16GB DDR4 512GB NVMe W11 Home | Procesador: Intel Core 7 240H | Tamaño De Pantalla: 14'' | Resolucion: Full HD (1920x1200) | Memoria Ram: 16 GB DDR4-3200 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 64 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel UHD Graphics"
+}

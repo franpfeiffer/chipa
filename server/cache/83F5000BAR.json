@@ -1,0 +1,25 @@
+{
+  "sku": "83F5000BAR",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "83F5000BAR",
+    "Marca": "LENOVO",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Not Lenovo Legion Pro 7 16IAX10H Ultra 9 32GB 1TB",
+    "Procesador": "Intel Core Ultra 9 275HX",
+    "Tamaño De Pantalla": "16''",
+    "Resolucion": "WQXGA (3260 x 1600)",
+    "Memoria Ram": "32 GB DDR5-5600 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "32 GB",
+    "Almacenamiento": "1 TB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "NVIDIA GeForce RTX 5080 16 gb GDDR7"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 83F5000BAR | Marca: LENOVO | Linea: NOTEBOOKS CONSUMO | Detalles: Not Lenovo Legion Pro 7 16IAX10H Ultra 9 32GB 1TB | Procesador: Intel Core Ultra 9 275HX | Tamaño De Pantalla: 16'' | Resolucion: WQXGA (3260 x 1600) | Memoria Ram: 32 GB DDR5-5600 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 32 GB | Almacenamiento: 1 TB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: NVIDIA GeForce RTX 5080 16 gb GDDR7"
+}

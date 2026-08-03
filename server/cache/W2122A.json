@@ -1,0 +1,18 @@
+{
+  "sku": "W2122A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2122A",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP 212A Amarillo LaerJet",
+    "Modelo/Serie": "212A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "4.500",
+    "Impresoras Compatibles": "HP LJ Ent M555, MFP M578"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2122A | Marca: Hp | Detalle presea: Toner HP 212A Amarillo LaerJet | Modelo/Serie: 212A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 4.500 | Impresoras Compatibles: HP LJ Ent M555, MFP M578"
+}

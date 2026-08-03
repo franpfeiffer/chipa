@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "memorias notebook",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Factor de Forma",
+    "Tipo de Memoria RAM",
+    "Tamaño de Memoria RAM",
+    "Velocidad Máxima de Memoria RAM",
+    "Latencia CAS (CL)",
+    "Voltaje Base",
+    "Disipador Incluido",
+    "Unidades x Kit",
+    "Iluminación",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad Máxima de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Latencia CAS (CL)": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Voltaje Base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Disipador Incluido": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Unidades x Kit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Iluminación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

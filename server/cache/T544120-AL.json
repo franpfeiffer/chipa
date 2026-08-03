@@ -1,0 +1,18 @@
+{
+  "sku": "T544120-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T544120-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 544 Negro",
+    "Modelo/Serie": "544",
+    "Color": "Negro",
+    "Volumen (ml)": "65 ml",
+    "Rendimiento (Páginas Aprox.)": "4.500",
+    "Impresoras Compatibles": "L3210, L3250, L1210, L5290"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T544120-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 544 Negro | Modelo/Serie: 544 | Color: Negro | Volumen (ml): 65 ml | Rendimiento (Páginas Aprox.): 4.500 | Impresoras Compatibles: L3210, L3250, L1210, L5290"
+}

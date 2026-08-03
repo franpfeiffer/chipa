@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cpu coolers",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Tipo",
+    "Cantidad de Heatpipes",
+    "Cantidad de Fan Coolers",
+    "Tamaño del Fan Cooler",
+    "Velocidad",
+    "Iluminación",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad de Heatpipes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad de Fan Coolers": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño del Fan Cooler": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Iluminación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

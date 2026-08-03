@@ -1,0 +1,18 @@
+{
+  "sku": "CH561HL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CH561HL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 122 Negro",
+    "Modelo/Serie": "122 Estándar",
+    "Color": "Negro",
+    "Volumen (ml)": "2 ml",
+    "Rendimiento (Páginas Aprox.)": "120",
+    "Impresoras Compatibles": "HP DJ 1000, 1050, 2050, 3050."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CH561HL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 122 Negro | Modelo/Serie: 122 Estándar | Color: Negro | Volumen (ml): 2 ml | Rendimiento (Páginas Aprox.): 120 | Impresoras Compatibles: HP DJ 1000, 1050, 2050, 3050."
+}

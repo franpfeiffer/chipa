@@ -1,0 +1,18 @@
+{
+  "sku": "CE322A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE322A",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 128A Amarillo LaserJet",
+    "Modelo/Serie": "128A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.300",
+    "Impresoras Compatibles": "HP LJ Pro CP1525/CM1415"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE322A | Marca: N/D | Detalle presea: Cartucho de toner 128A Amarillo LaserJet | Modelo/Serie: 128A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.300 | Impresoras Compatibles: HP LJ Pro CP1525/CM1415"
+}

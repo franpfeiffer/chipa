@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "placas de video",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Microarquitectura",
+    "Familia",
+    "GPU",
+    "BUS Estándar",
+    "Tipo de Memoria de Video",
+    "Tamaño de la Memoria de Video",
+    "Número de Fan Coolers",
+    "Conector de Alimentación",
+    "Fuente Recomendada",
+    "Puertos USB TIPO C",
+    "Puertos DISPLAYPORT",
+    "Puertos HDMI",
+    "Puertos VGA",
+    "Puertos DVI-D",
+    "Puertos DVI-I",
+    "Iluminación",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Microarquitectura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Familia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "GPU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "BUS Estándar": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo de Memoria de Video": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño de la Memoria de Video": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Número de Fan Coolers": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Conector de Alimentación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Fuente Recomendada": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos USB TIPO C": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DISPLAYPORT": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos HDMI": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos VGA": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DVI-D": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DVI-I": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Iluminación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

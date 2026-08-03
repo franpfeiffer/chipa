@@ -1,0 +1,18 @@
+{
+  "sku": "3ED68A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3ED68A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 712 Magenta",
+    "Modelo/Serie": "712",
+    "Color": "Magenta",
+    "Volumen (ml)": "29 ml",
+    "Rendimiento (Páginas Aprox.)": "800",
+    "Impresoras Compatibles": "HP DesignJet T650, T250, T210, T1600 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3ED68A | Marca: Hp | Detalle presea: Cartucho de Tinta HP 712 Magenta | Modelo/Serie: 712 | Color: Magenta | Volumen (ml): 29 ml | Rendimiento (Páginas Aprox.): 800 | Impresoras Compatibles: HP DesignJet T650, T250, T210, T1600 series."
+}

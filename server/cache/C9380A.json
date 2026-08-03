@@ -1,0 +1,18 @@
+{
+  "sku": "C9380A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "C9380A",
+    "Marca": "Hp",
+    "Detalle presea": "HP 72 Printhead Grey/Black Photo 130 ml",
+    "Modelo/Serie": "72",
+    "Color": "Negro - Gris",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "N/D",
+    "Impresoras Compatibles": "HP OfficeJet Pro K5400, K550, K8600, L7580, L7590."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: C9380A | Marca: Hp | Detalle presea: HP 72 Printhead Grey/Black Photo 130 ml | Modelo/Serie: 72 | Color: Negro - Gris | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): N/D | Impresoras Compatibles: HP OfficeJet Pro K5400, K550, K8600, L7580, L7590."
+}

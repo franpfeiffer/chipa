@@ -1,0 +1,18 @@
+{
+  "sku": "DR3460",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "DR3460",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de tóner para DCP-L5600DN",
+    "Modelo/Serie": "DR-3460",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "50.000",
+    "Impresoras Compatibles": "Brother HL-L5100DN, MFC-L5900DW/L6900DW"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: DR3460 | Marca: N/D | Detalle presea: Cartucho de tóner para DCP-L5600DN | Modelo/Serie: DR-3460 | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 50.000 | Impresoras Compatibles: Brother HL-L5100DN, MFC-L5900DW/L6900DW"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "T673620-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T673620-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 673 Magenta Claro",
+    "Modelo/Serie": "673",
+    "Color": "Magenta",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "5.400",
+    "Impresoras Compatibles": "L800, L805, L810, L850, L1800 (6 Colores)"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T673620-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 673 Magenta Claro | Modelo/Serie: 673 | Color: Magenta | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 5.400 | Impresoras Compatibles: L800, L805, L810, L850, L1800 (6 Colores)"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "CF226A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF226A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 26A Negro",
+    "Modelo/Serie": "26A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "3.100",
+    "Impresoras Compatibles": "HP LJ Pro M402/M426"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF226A | Marca: Hp | Detalle presea: Tóner HP 26A Negro | Modelo/Serie: 26A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 3.100 | Impresoras Compatibles: HP LJ Pro M402/M426"
+}

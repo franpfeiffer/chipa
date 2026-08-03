@@ -1,0 +1,25 @@
+{
+  "sku": "A4GV3LA",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "A4GV3LA",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "NB HP Laptop R5-7520 FHD 14 8GB/512 W11h",
+    "Procesador": "AMD Ryzen 5 7520U",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "FHD (1920 x 1080)",
+    "Memoria Ram": "8 GB LPDDR5-5500 MHz",
+    "Slots De Memoria": "Mem Soldada",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "8 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "AMD Radeon"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: A4GV3LA | Marca: HP | Linea: NOTEBOOKS CONSUMO | Detalles: NB HP Laptop R5-7520 FHD 14 8GB/512 W11h | Procesador: AMD Ryzen 5 7520U | Tamaño De Pantalla: 14'' | Resolucion: FHD (1920 x 1080) | Memoria Ram: 8 GB LPDDR5-5500 MHz | Slots De Memoria: Mem Soldada | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 8 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: AMD Radeon"
+}

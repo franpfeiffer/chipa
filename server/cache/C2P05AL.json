@@ -1,0 +1,18 @@
+{
+  "sku": "C2P05AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "C2P05AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 62XL Negro",
+    "Modelo/Serie": "62XL",
+    "Color": "Negro",
+    "Volumen (ml)": "12 ml",
+    "Rendimiento (Páginas Aprox.)": "600",
+    "Impresoras Compatibles": "HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: C2P05AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 62XL Negro | Modelo/Serie: 62XL | Color: Negro | Volumen (ml): 12 ml | Rendimiento (Páginas Aprox.): 600 | Impresoras Compatibles: HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+}

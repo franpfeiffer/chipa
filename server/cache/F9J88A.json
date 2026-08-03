@@ -1,0 +1,18 @@
+{
+  "sku": "F9J88A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "F9J88A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 744 Negro Mate/Rojo Cromatico",
+    "Modelo/Serie": "744",
+    "Color": "Negro Mate - Rojo Cromatico",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "N/D",
+    "Impresoras Compatibles": "HP DesignJet T830, T730."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: F9J88A | Marca: Hp | Detalle presea: Cartucho de Tinta HP 744 Negro Mate/Rojo Cromatico | Modelo/Serie: 744 | Color: Negro Mate - Rojo Cromatico | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): N/D | Impresoras Compatibles: HP DesignJet T830, T730."
+}

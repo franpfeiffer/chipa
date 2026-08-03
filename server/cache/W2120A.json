@@ -1,0 +1,18 @@
+{
+  "sku": "W2120A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2120A",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP 212A Black LaerJet",
+    "Modelo/Serie": "212A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "5.500",
+    "Impresoras Compatibles": "HP LJ Ent M555, MFP M578"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2120A | Marca: Hp | Detalle presea: Toner HP 212A Black LaerJet | Modelo/Serie: 212A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 5.500 | Impresoras Compatibles: HP LJ Ent M555, MFP M578"
+}

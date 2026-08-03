@@ -1,0 +1,18 @@
+{
+  "sku": "CE272A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE272A",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 650A Amarillo LaserJet",
+    "Modelo/Serie": "650A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "15.000",
+    "Impresoras Compatibles": "HP LJ Ent M680, M651"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE272A | Marca: N/D | Detalle presea: Cartucho de toner 650A Amarillo LaserJet | Modelo/Serie: 650A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 15.000 | Impresoras Compatibles: HP LJ Ent M680, M651"
+}

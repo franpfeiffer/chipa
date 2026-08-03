@@ -1,0 +1,18 @@
+{
+  "sku": "CF400A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF400A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 201A Negro",
+    "Modelo/Serie": "201A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.420",
+    "Impresoras Compatibles": "HP LJ Pro M252dw, M277dw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF400A | Marca: Hp | Detalle presea: Tóner HP 201A Negro | Modelo/Serie: 201A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.420 | Impresoras Compatibles: HP LJ Pro M252dw, M277dw"
+}

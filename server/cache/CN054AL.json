@@ -1,0 +1,18 @@
+{
+  "sku": "CN054AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN054AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 933XL Cian",
+    "Modelo/Serie": "933 XL",
+    "Color": "Cian",
+    "Volumen (ml)": "8.5 ml",
+    "Rendimiento (Páginas Aprox.)": "825",
+    "Impresoras Compatibles": "HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN054AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 933XL Cian | Modelo/Serie: 933 XL | Color: Cian | Volumen (ml): 8.5 ml | Rendimiento (Páginas Aprox.): 825 | Impresoras Compatibles: HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "CN045AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN045AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 950XL Negro",
+    "Modelo/Serie": "950 XL",
+    "Color": "Negro",
+    "Volumen (ml)": "53 ml",
+    "Rendimiento (Páginas Aprox.)": "2.300",
+    "Impresoras Compatibles": "HP OfficeJet Pro 8100, 8600, 8610, 8620, 8630, 8640, 8660."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN045AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 950XL Negro | Modelo/Serie: 950 XL | Color: Negro | Volumen (ml): 53 ml | Rendimiento (Páginas Aprox.): 2.300 | Impresoras Compatibles: HP OfficeJet Pro 8100, 8600, 8610, 8620, 8630, 8640, 8660."
+}

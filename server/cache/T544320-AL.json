@@ -1,0 +1,18 @@
+{
+  "sku": "T544320-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T544320-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 544 Magenta",
+    "Modelo/Serie": "544",
+    "Color": "Magenta",
+    "Volumen (ml)": "65 ml",
+    "Rendimiento (Páginas Aprox.)": "7.500",
+    "Impresoras Compatibles": "L3210, L3250, L1210, L5290"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T544320-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 544 Magenta | Modelo/Serie: 544 | Color: Magenta | Volumen (ml): 65 ml | Rendimiento (Páginas Aprox.): 7.500 | Impresoras Compatibles: L3210, L3250, L1210, L5290"
+}

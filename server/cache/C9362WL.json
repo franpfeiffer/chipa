@@ -1,0 +1,18 @@
+{
+  "sku": "C9362WL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "C9362WL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 92 Negro",
+    "Modelo/Serie": "92 Estándar",
+    "Color": "Negro",
+    "Volumen (ml)": "5 ml",
+    "Rendimiento (Páginas Aprox.)": "220",
+    "Impresoras Compatibles": "HP DJ 5440, 6310, 6840; HP PSC 1510, 2355."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: C9362WL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 92 Negro | Modelo/Serie: 92 Estándar | Color: Negro | Volumen (ml): 5 ml | Rendimiento (Páginas Aprox.): 220 | Impresoras Compatibles: HP DJ 5440, 6310, 6840; HP PSC 1510, 2355."
+}

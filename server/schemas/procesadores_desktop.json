@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "procesadores desktop",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Arquitectura",
+    "Familia",
+    "Socket",
+    "Nucleos Totales",
+    "Hilos Totales",
+    "Frecuencia Base",
+    "Frecuencia Máxima",
+    "Tipo de Memoria RAM",
+    "Velocidad Máxima de Memoria RAM",
+    "Versión de PCI Express",
+    "Gráficos Integrados",
+    "Modelo de Gráficos Integrados",
+    "Frecuencia Gráficos Integrados",
+    "CPU Cooler Incluido",
+    "TDP",
+    "Litografía"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Arquitectura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Familia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Socket": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Nucleos Totales": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Hilos Totales": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Frecuencia Base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Frecuencia Máxima": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad Máxima de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Versión de PCI Express": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Gráficos Integrados": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo de Gráficos Integrados": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Frecuencia Gráficos Integrados": {
+      "type": "string",
+      "minLength": 1
+    },
+    "CPU Cooler Incluido": {
+      "type": "string",
+      "minLength": 1
+    },
+    "TDP": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Litografía": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

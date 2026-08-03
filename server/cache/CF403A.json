@@ -1,0 +1,18 @@
+{
+  "sku": "CF403A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF403A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 201A Magenta",
+    "Modelo/Serie": "400A",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.330",
+    "Impresoras Compatibles": "HP LJ Pro M252dw, M277dw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF403A | Marca: Hp | Detalle presea: Tóner HP 201A Magenta | Modelo/Serie: 400A | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.330 | Impresoras Compatibles: HP LJ Pro M252dw, M277dw"
+}

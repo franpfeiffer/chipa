@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "notebooks",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Linea",
+    "Detalles",
+    "Procesador",
+    "Tamaño De Pantalla",
+    "Resolucion",
+    "Memoria Ram",
+    "Slots De Memoria",
+    "Slots Memoria Disponibles",
+    "Memoria Maxima Soportada",
+    "Almacenamiento",
+    "Tipo De Almacenamiento",
+    "Sistema Operativo",
+    "Placa De Video"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Linea": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Detalles": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Procesador": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño De Pantalla": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Resolucion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Memoria Ram": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Slots De Memoria": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Slots Memoria Disponibles": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Memoria Maxima Soportada": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Almacenamiento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo De Almacenamiento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Sistema Operativo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Placa De Video": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

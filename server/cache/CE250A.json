@@ -1,0 +1,18 @@
+{
+  "sku": "CE250A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE250A",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 504A Negro LaserJet",
+    "Modelo/Serie": "504A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "5.000",
+    "Impresoras Compatibles": "HP LJ Pro CP3525/CM3530"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE250A | Marca: N/D | Detalle presea: Cartucho de toner 504A Negro LaserJet | Modelo/Serie: 504A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 5.000 | Impresoras Compatibles: HP LJ Pro CP3525/CM3530"
+}

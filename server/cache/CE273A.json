@@ -1,0 +1,18 @@
+{
+  "sku": "CE273A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE273A",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 650A Magenta LaserJet",
+    "Modelo/Serie": "650A",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "15.000",
+    "Impresoras Compatibles": "HP LJ Ent M680, M651"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE273A | Marca: N/D | Detalle presea: Cartucho de toner 650A Magenta LaserJet | Modelo/Serie: 650A | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 15.000 | Impresoras Compatibles: HP LJ Ent M680, M651"
+}

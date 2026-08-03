@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "insumos",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Detalle presea",
+    "Modelo/Serie",
+    "Color",
+    "Volumen (ml)",
+    "Rendimiento (Páginas Aprox.)",
+    "Impresoras Compatibles"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Detalle presea": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo/Serie": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Volumen (ml)": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Rendimiento (Páginas Aprox.)": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Impresoras Compatibles": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

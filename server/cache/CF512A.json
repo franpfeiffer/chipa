@@ -1,0 +1,18 @@
+{
+  "sku": "CF512A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF512A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 204A Amarillo",
+    "Modelo/Serie": "202A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "900",
+    "Impresoras Compatibles": "HP LJ Pro M254dw, M281cdw/fdw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF512A | Marca: Hp | Detalle presea: Tóner HP 204A Amarillo | Modelo/Serie: 202A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 900 | Impresoras Compatibles: HP LJ Pro M254dw, M281cdw/fdw"
+}

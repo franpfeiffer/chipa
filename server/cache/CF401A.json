@@ -1,0 +1,18 @@
+{
+  "sku": "CF401A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF401A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 201A Cian",
+    "Modelo/Serie": "201A",
+    "Color": "Cian",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.330",
+    "Impresoras Compatibles": "HP LJ Pro M252dw, M277dw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF401A | Marca: Hp | Detalle presea: Tóner HP 201A Cian | Modelo/Serie: 201A | Color: Cian | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.330 | Impresoras Compatibles: HP LJ Pro M252dw, M277dw"
+}

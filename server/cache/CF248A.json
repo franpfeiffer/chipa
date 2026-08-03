@@ -1,0 +1,18 @@
+{
+  "sku": "CF248A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF248A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 48A Negro",
+    "Modelo/Serie": "48A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP LJ Pro M15/M28"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF248A | Marca: Hp | Detalle presea: Tóner HP 48A Negro | Modelo/Serie: 48A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP LJ Pro M15/M28"
+}

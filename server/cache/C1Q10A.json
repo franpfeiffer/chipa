@@ -1,0 +1,18 @@
+{
+  "sku": "C1Q10A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "C1Q10A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 711 Negro/Cian/Magenta/Amarillo",
+    "Modelo/Serie": "711",
+    "Color": "Negro - Cyan - Magenta - Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "N/D",
+    "Impresoras Compatibles": "HP DesignJet T120, T520."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: C1Q10A | Marca: Hp | Detalle presea: Cartucho de Tinta HP 711 Negro/Cian/Magenta/Amarillo | Modelo/Serie: 711 | Color: Negro - Cyan - Magenta - Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): N/D | Impresoras Compatibles: HP DesignJet T120, T520."
+}

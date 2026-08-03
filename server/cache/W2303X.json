@@ -1,0 +1,18 @@
+{
+  "sku": "W2303X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2303X",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP LaserJet 230X magenta",
+    "Modelo/Serie": "230X",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "5.500",
+    "Impresoras Compatibles": "HP LJ Pro M454, M479"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2303X | Marca: Hp | Detalle presea: Toner HP LaserJet 230X magenta | Modelo/Serie: 230X | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 5.500 | Impresoras Compatibles: HP LJ Pro M454, M479"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "L0S50AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "L0S50AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 954 Cian",
+    "Modelo/Serie": "954",
+    "Color": "Cian",
+    "Volumen (ml)": "10 ml",
+    "Rendimiento (Páginas Aprox.)": "700",
+    "Impresoras Compatibles": "HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: L0S50AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 954 Cian | Modelo/Serie: 954 | Color: Cian | Volumen (ml): 10 ml | Rendimiento (Páginas Aprox.): 700 | Impresoras Compatibles: HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+}

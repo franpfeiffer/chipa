@@ -1,0 +1,873 @@
+{
+  "procesadores desktop": {
+    "nombre_original": "PROCESADORES - PROCESADORES DESKTOP",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Arquitectura",
+      "Familia",
+      "Socket",
+      "Nucleos Totales",
+      "Hilos Totales",
+      "Frecuencia Base",
+      "Frecuencia Máxima",
+      "Tipo de Memoria RAM",
+      "Velocidad Máxima de Memoria RAM",
+      "Versión de PCI Express",
+      "Gráficos Integrados",
+      "Modelo de Gráficos Integrados",
+      "Frecuencia Gráficos Integrados",
+      "CPU Cooler Incluido",
+      "TDP",
+      "Litografía"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Core i9-12900KS",
+        "Arquitectura": "ALDER LAKE",
+        "Familia": "Intel Core i9",
+        "Socket": "LGA1700",
+        "Nucleos Totales": "16",
+        "Hilos Totales": "24",
+        "Frecuencia Base": "2.50GHz",
+        "Frecuencia Máxima": "5.50GHz",
+        "Tipo de Memoria RAM": "DDR4/DDR5",
+        "Velocidad Máxima de Memoria RAM": "DDR4-3200MHz/DDR5-4800MHz",
+        "Versión de PCI Express": "PCIe 5.0",
+        "Gráficos Integrados": "SI",
+        "Modelo de Gráficos Integrados": "Intel UHD Graphics 770",
+        "Frecuencia Gráficos Integrados": "300MHz",
+        "CPU Cooler Incluido": "NO",
+        "TDP": "150",
+        "Litografía": "Intel 7"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Core i9-12900KS",
+      "Arquitectura": "ALDER LAKE",
+      "Familia": "Intel Core i9",
+      "Socket": "LGA1700",
+      "Nucleos Totales": "16",
+      "Hilos Totales": "24",
+      "Frecuencia Base": "2.50GHz",
+      "Frecuencia Máxima": "5.50GHz",
+      "Tipo de Memoria RAM": "DDR4/DDR5",
+      "Velocidad Máxima de Memoria RAM": "DDR4-3200MHz/DDR5-4800MHz",
+      "Versión de PCI Express": "PCIe 5.0",
+      "Gráficos Integrados": "SI",
+      "Modelo de Gráficos Integrados": "Intel UHD Graphics 770",
+      "Frecuencia Gráficos Integrados": "300MHz",
+      "CPU Cooler Incluido": "NO",
+      "TDP": "150",
+      "Litografía": "Intel 7"
+    }
+  },
+  "motherboards desktop": {
+    "nombre_original": "MOTHERBOARDS - MOTHERBOARDS DESKTOP",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Chipsets Series",
+      "Chipset",
+      "Socket",
+      "Factor de Forma",
+      "Overclock Desbloqueado",
+      "Tipo de Memoria RAM",
+      "Factor de Forma de Memoria RAM",
+      "Cantidad de Slots de Memoria RAM",
+      "Versión de PCI Express",
+      "Cantidad de Puertos SATA",
+      "Cantidad de Puertos M.2",
+      "WIFI",
+      "BLUETOOTH",
+      "Puertos USB TIPO A (Panel Trasero)",
+      "Puertos USB TIPO C (Panel Trasero)",
+      "Puertos DISPLAYPORT",
+      "Puertos HDMI",
+      "Puertos D-Sub",
+      "Puertos DVI-D",
+      "Puertos DVI-I",
+      "FLASH BIOS BUTTON"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Z690 AORUS ULTRA",
+        "Chipsets Series": "Intel Chipsets Serie 600",
+        "Chipset": "Intel Chipset Z690",
+        "Socket": "LGA1700",
+        "Factor de Forma": "ATX",
+        "Overclock Desbloqueado": "SI",
+        "Tipo de Memoria RAM": "DDR5",
+        "Factor de Forma de Memoria RAM": "UDIMM",
+        "Cantidad de Slots de Memoria RAM": "4",
+        "Versión de PCI Express": "PCIe 5.0",
+        "Cantidad de Puertos SATA": "6",
+        "Cantidad de Puertos M.2": "4",
+        "WIFI": "SI",
+        "BLUETOOTH": "SI",
+        "Puertos USB TIPO A (Panel Trasero)": "4",
+        "Puertos USB TIPO C (Panel Trasero)": "1",
+        "Puertos DISPLAYPORT": "1",
+        "Puertos HDMI": "0",
+        "Puertos D-Sub": "0",
+        "Puertos DVI-D": "0",
+        "Puertos DVI-I": "0",
+        "FLASH BIOS BUTTON": "SI"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Z690 AORUS ULTRA",
+      "Chipsets Series": "Intel Chipsets Serie 600",
+      "Chipset": "Intel Chipset Z690",
+      "Socket": "LGA1700",
+      "Factor de Forma": "ATX",
+      "Overclock Desbloqueado": "SI",
+      "Tipo de Memoria RAM": "DDR5",
+      "Factor de Forma de Memoria RAM": "UDIMM",
+      "Cantidad de Slots de Memoria RAM": "4",
+      "Versión de PCI Express": "PCIe 5.0",
+      "Cantidad de Puertos SATA": "6",
+      "Cantidad de Puertos M.2": "4",
+      "WIFI": "SI",
+      "BLUETOOTH": "SI",
+      "Puertos USB TIPO A (Panel Trasero)": "4",
+      "Puertos USB TIPO C (Panel Trasero)": "1",
+      "Puertos DISPLAYPORT": "1",
+      "Puertos HDMI": "0",
+      "Puertos D-Sub": "0",
+      "Puertos DVI-D": "0",
+      "Puertos DVI-I": "0",
+      "FLASH BIOS BUTTON": "SI"
+    }
+  },
+  "memorias pc": {
+    "nombre_original": "MEMORIAS RAM - MEMORIAS PC",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Tipo de Memoria RAM",
+      "Tamaño de Memoria RAM",
+      "Velocidad Máxima de Memoria RAM",
+      "Latencia CAS (CL)",
+      "Voltaje Base",
+      "Disipador Incluido",
+      "Unidades x Kit",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Fury Beast",
+        "Factor de Forma": "UDIMM",
+        "Tipo de Memoria RAM": "DDR5",
+        "Tamaño de Memoria RAM": "64GB",
+        "Velocidad Máxima de Memoria RAM": "6000MHz",
+        "Latencia CAS (CL)": "CL38",
+        "Voltaje Base": "1.10V",
+        "Disipador Incluido": "SI",
+        "Unidades x Kit": "(2 x 32GB)",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Fury Beast",
+      "Factor de Forma": "UDIMM",
+      "Tipo de Memoria RAM": "DDR5",
+      "Tamaño de Memoria RAM": "64GB",
+      "Velocidad Máxima de Memoria RAM": "6000MHz",
+      "Latencia CAS (CL)": "CL38",
+      "Voltaje Base": "1.10V",
+      "Disipador Incluido": "SI",
+      "Unidades x Kit": "(2 x 32GB)",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "memorias notebook": {
+    "nombre_original": "MEMORIAS RAM - MEMORIAS NOTEBOOK",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Tipo de Memoria RAM",
+      "Tamaño de Memoria RAM",
+      "Velocidad Máxima de Memoria RAM",
+      "Latencia CAS (CL)",
+      "Voltaje Base",
+      "Disipador Incluido",
+      "Unidades x Kit",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Fury Impact",
+        "Factor de Forma": "SODIMM",
+        "Tipo de Memoria RAM": "DDR5",
+        "Tamaño de Memoria RAM": "64GB",
+        "Velocidad Máxima de Memoria RAM": "4800MHz",
+        "Latencia CAS (CL)": "CL38",
+        "Voltaje Base": "1.10V",
+        "Disipador Incluido": "NO",
+        "Unidades x Kit": "(2 x 32GB)",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Fury Impact",
+      "Factor de Forma": "SODIMM",
+      "Tipo de Memoria RAM": "DDR5",
+      "Tamaño de Memoria RAM": "64GB",
+      "Velocidad Máxima de Memoria RAM": "4800MHz",
+      "Latencia CAS (CL)": "CL38",
+      "Voltaje Base": "1.10V",
+      "Disipador Incluido": "NO",
+      "Unidades x Kit": "(2 x 32GB)",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "gabinetes": {
+    "nombre_original": "GABINETES - GABINETES",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Material del Panel Lateral",
+      "Motherboards Compatibles",
+      "Fuentes Compatibles",
+      "Fuente Incluida",
+      "Certificación de la Fuente",
+      "Potencia de la Fuente",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "V200 TG",
+        "Factor de Forma": "Mid Tower",
+        "Material del Panel Lateral": "Vidrio Templado",
+        "Motherboards Compatibles": "ATX",
+        "Fuentes Compatibles": "ATX",
+        "Fuente Incluida": "C/Fuente",
+        "Certificación de la Fuente": "80 Plus White",
+        "Potencia de la Fuente": "600W",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "V200 TG",
+      "Factor de Forma": "Mid Tower",
+      "Material del Panel Lateral": "Vidrio Templado",
+      "Motherboards Compatibles": "ATX",
+      "Fuentes Compatibles": "ATX",
+      "Fuente Incluida": "C/Fuente",
+      "Certificación de la Fuente": "80 Plus White",
+      "Potencia de la Fuente": "600W",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "fuentes": {
+    "nombre_original": "FUENTES - FUENTES",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Certificación",
+      "Potencia",
+      "Factor de Forma",
+      "Tamaño del Fan Cooler",
+      "Anclaje de Conectores",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "MPG A850GF",
+        "Certificación": "80 Plus Gold",
+        "Potencia": "850W",
+        "Factor de Forma": "ATX",
+        "Tamaño del Fan Cooler": "120mm",
+        "Anclaje de Conectores": "Modular",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "MPG A850GF",
+      "Certificación": "80 Plus Gold",
+      "Potencia": "850W",
+      "Factor de Forma": "ATX",
+      "Tamaño del Fan Cooler": "120mm",
+      "Anclaje de Conectores": "Modular",
+      "Color": "Negro"
+    }
+  },
+  "memorias flash": {
+    "nombre_original": "MEMORIAS FLASH - MEMORIAS FLASH",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Capacidad",
+      "Clasificación de Velocidad",
+      "Velocidad de Lectura",
+      "Velocidad de Escritura",
+      "Adaptador Incluido"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Canvas Select Plus",
+        "Factor de Forma": "MicroSDXC",
+        "Capacidad": "128GB",
+        "Clasificación de Velocidad": "UHS-I U1 V10 A1",
+        "Velocidad de Lectura": "100MB/s",
+        "Velocidad de Escritura": "85MB/s",
+        "Adaptador Incluido": "SI"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Canvas Select Plus",
+      "Factor de Forma": "MicroSDXC",
+      "Capacidad": "128GB",
+      "Clasificación de Velocidad": "UHS-I U1 V10 A1",
+      "Velocidad de Lectura": "100MB/s",
+      "Velocidad de Escritura": "85MB/s",
+      "Adaptador Incluido": "SI"
+    }
+  },
+  "pen drives": {
+    "nombre_original": "PEN DRIVES - PEN DRIVES",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Capacidad",
+      "Interfaz de Conexión",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "DataTraveler Kyson",
+        "Capacidad": "128GB",
+        "Interfaz de Conexión": "USB 3.2 Gen 1 Tipo A",
+        "Color": "Gris"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "DataTraveler Kyson",
+      "Capacidad": "128GB",
+      "Interfaz de Conexión": "USB 3.2 Gen 1 Tipo A",
+      "Color": "Gris"
+    }
+  },
+  "placas de video": {
+    "nombre_original": "PLACAS DE VIDEO - PLACAS DE VIDEO",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Microarquitectura",
+      "Familia",
+      "GPU",
+      "BUS Estándar",
+      "Tipo de Memoria de Video",
+      "Tamaño de la Memoria de Video",
+      "Número de Fan Coolers",
+      "Conector de Alimentación",
+      "Fuente Recomendada",
+      "Puertos USB TIPO C",
+      "Puertos DISPLAYPORT",
+      "Puertos HDMI",
+      "Puertos VGA",
+      "Puertos DVI-D",
+      "Puertos DVI-I",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "RTX 3090 Ti GAMING X TRIO 24G",
+        "Microarquitectura": "AMPERE",
+        "Familia": "NVIDIA GeForce",
+        "GPU": "RTX 3090TI",
+        "BUS Estándar": "PCIe 4.0",
+        "Tipo de Memoria de Video": "GDDR6X",
+        "Tamaño de la Memoria de Video": "24GB",
+        "Número de Fan Coolers": "3",
+        "Conector de Alimentación": "1x16 pin",
+        "Fuente Recomendada": "850W",
+        "Puertos USB TIPO C": "0",
+        "Puertos DISPLAYPORT": "3",
+        "Puertos HDMI": "1",
+        "Puertos VGA": "0",
+        "Puertos DVI-D": "0",
+        "Puertos DVI-I": "0",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "RTX 3090 Ti GAMING X TRIO 24G",
+      "Microarquitectura": "AMPERE",
+      "Familia": "NVIDIA GeForce",
+      "GPU": "RTX 3090TI",
+      "BUS Estándar": "PCIe 4.0",
+      "Tipo de Memoria de Video": "GDDR6X",
+      "Tamaño de la Memoria de Video": "24GB",
+      "Número de Fan Coolers": "3",
+      "Conector de Alimentación": "1x16 pin",
+      "Fuente Recomendada": "850W",
+      "Puertos USB TIPO C": "0",
+      "Puertos DISPLAYPORT": "3",
+      "Puertos HDMI": "1",
+      "Puertos VGA": "0",
+      "Puertos DVI-D": "0",
+      "Puertos DVI-I": "0",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "discos internos ssd": {
+    "nombre_original": "DISCOS INTERNOS SSD - DISCOS INTERNOS SSD",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Capacidad",
+      "Interfaz de Conexión",
+      "Velocidad de Lectura Máxima",
+      "Velocidad de Escritura Máxima",
+      "Disipador Incluido"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "A400",
+        "Factor de Forma": "2.5\"",
+        "Capacidad": "480GB",
+        "Interfaz de Conexión": "SATA 3.0",
+        "Velocidad de Lectura Máxima": "500MB/s",
+        "Velocidad de Escritura Máxima": "450MB/s"
+      },
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "P3",
+        "Factor de Forma": "M.2",
+        "Capacidad": "500GB",
+        "Interfaz de Conexión": "NVMe PCIe 3.0",
+        "Velocidad de Lectura Máxima": "3500MB/s",
+        "Velocidad de Escritura Máxima": "1900MB/s",
+        "Disipador Incluido": "NO"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "A400",
+      "Factor de Forma": "2.5\"",
+      "Capacidad": "480GB",
+      "Interfaz de Conexión": "SATA 3.0",
+      "Velocidad de Lectura Máxima": "500MB/s",
+      "Velocidad de Escritura Máxima": "450MB/s"
+    }
+  },
+  "discos internos hdd": {
+    "nombre_original": "DISCOS INTERNOS HDD - DISCOS INTERNOS HDD",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Factor de Forma",
+      "Capacidad",
+      "Interfaz de Conexión",
+      "Velocidad Rotación",
+      "Memoria Caché",
+      "Velocidad de Transferencia"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Blue",
+        "Factor de Forma": "3.5\"",
+        "Capacidad": "1TB",
+        "Interfaz de Conexión": "SATA 3.0",
+        "Velocidad Rotación": "7200rpm",
+        "Memoria Caché": "64MB",
+        "Velocidad de Transferencia": "150MB/s"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Blue",
+      "Factor de Forma": "3.5\"",
+      "Capacidad": "1TB",
+      "Interfaz de Conexión": "SATA 3.0",
+      "Velocidad Rotación": "7200rpm",
+      "Memoria Caché": "64MB",
+      "Velocidad de Transferencia": "150MB/s"
+    }
+  },
+  "discos externos ssd": {
+    "nombre_original": "DISCOS EXTERNOS SSD - DISCOS EXTERNOS SSD",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Capacidad",
+      "Interfaz de Conexión",
+      "Velocidad de Lectura",
+      "Velocidad de Escritura",
+      "Adaptador Incluido",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "X6",
+        "Capacidad": "1TB",
+        "Interfaz de Conexión": "USB 3.2 Gen 2x2 Tipo C",
+        "Velocidad de Lectura": "800MB/s",
+        "Velocidad de Escritura": "540MB/s",
+        "Adaptador Incluido": "NO",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "X6",
+      "Capacidad": "1TB",
+      "Interfaz de Conexión": "USB 3.2 Gen 2x2 Tipo C",
+      "Velocidad de Lectura": "800MB/s",
+      "Velocidad de Escritura": "540MB/s",
+      "Adaptador Incluido": "NO",
+      "Color": "Negro"
+    }
+  },
+  "discos externos hdd": {
+    "nombre_original": "DISCOS EXTERNOS HDD - DISCOS EXTERNOS HDD",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Capacidad",
+      "Interfaz de Conexión",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Elements",
+        "Capacidad": "1TB",
+        "Interfaz de Conexión": "USB 3.0 Tipo A",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Elements",
+      "Capacidad": "1TB",
+      "Interfaz de Conexión": "USB 3.0 Tipo A",
+      "Color": "Negro"
+    }
+  },
+  "cpu coolers": {
+    "nombre_original": "COOLERS - CPU COOLERS",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Tipo",
+      "Cantidad de Heatpipes",
+      "Cantidad de Fan Coolers",
+      "Tamaño del Fan Cooler",
+      "Velocidad",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "UX200",
+        "Tipo": "AIR COOLER",
+        "Cantidad de Heatpipes": "4",
+        "Cantidad de Fan Coolers": "1",
+        "Tamaño del Fan Cooler": "120 mm",
+        "Velocidad": "1500rpm",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      },
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Water 3.0 360",
+        "Tipo": "LIQUID COOLER",
+        "Cantidad de Heatpipes": "0",
+        "Cantidad de Fan Coolers": "3",
+        "Tamaño del Fan Cooler": "120mm",
+        "Velocidad": "1500rpm",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "UX200",
+      "Tipo": "AIR COOLER",
+      "Cantidad de Heatpipes": "4",
+      "Cantidad de Fan Coolers": "1",
+      "Tamaño del Fan Cooler": "120 mm",
+      "Velocidad": "1500rpm",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "fan coolers": {
+    "nombre_original": "COOLERS - FAN COOLERS",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Tamaño del Fan Cooler",
+      "Velocidad",
+      "Controlador Incluido",
+      "Unidades x Kit",
+      "Iluminación",
+      "Color"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "Pure 12",
+        "Tamaño del Fan Cooler": "120mm",
+        "Velocidad": "1500rpm",
+        "Controlador Incluido": "SI",
+        "Unidades x Kit": "3",
+        "Iluminación": "ARGB",
+        "Color": "Negro"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "Pure 12",
+      "Tamaño del Fan Cooler": "120mm",
+      "Velocidad": "1500rpm",
+      "Controlador Incluido": "SI",
+      "Unidades x Kit": "3",
+      "Iluminación": "ARGB",
+      "Color": "Negro"
+    }
+  },
+  "monitores": {
+    "nombre_original": "MONITORES - MONITORES",
+    "atributos": [
+      "SKU",
+      "Marca",
+      "Modelo",
+      "Pulgadas",
+      "Tipo de Panel",
+      "Resolución",
+      "Brillo Máximo",
+      "Contraste",
+      "Tiempo de Respuesta",
+      "Soporte VESA",
+      "Cantidad Puertos USB Tipo A",
+      "Cantidad Puertos USB Tipo C",
+      "Cantidad Puertos HDMI",
+      "Cantidad Puertos VGA",
+      "Cantidad Puertos Display Port",
+      "Tasa de frecuencia de refresco",
+      "Diseño de Pantalla",
+      "Color",
+      "Altavoz Interno",
+      "Angulo de Visión",
+      "Relacion de Aspecto"
+    ],
+    "ejemplos": [
+      {
+        "SKU": "(completar)",
+        "Marca": "(completar)",
+        "Modelo": "G27QC",
+        "Pulgadas": "27\"",
+        "Tipo de Panel": "VA",
+        "Resolución": "2‎560x1440",
+        "Brillo Máximo": "250cd/m2",
+        "Contraste": "3000:1",
+        "Tiempo de Respuesta": "1ms",
+        "Soporte VESA": "SI",
+        "Cantidad Puertos USB Tipo A": "2",
+        "Cantidad Puertos USB Tipo C": "0",
+        "Cantidad Puertos HDMI": "2",
+        "Cantidad Puertos VGA": "0",
+        "Cantidad Puertos Display Port": "1",
+        "Tasa de frecuencia de refresco": "165Hz",
+        "Diseño de Pantalla": "Curvo",
+        "Color": "Negro",
+        "Altavoz Interno": "SI",
+        "Angulo de Visión": "178°/178°",
+        "Relacion de Aspecto": "16:9"
+      }
+    ],
+    "reglas": [
+      "Respetar EXACTAMENTE el formato del ejemplo: unidades, mayusculas, espacios y simbolos (ej: '2.50GHz', 'DDR5-4800MHz').",
+      "Si un atributo no aparece en la fuente oficial, usar N/D.",
+      "SI/NO en mayusculas para atributos booleanos."
+    ],
+    "ejemplo": {
+      "SKU": "(completar)",
+      "Marca": "(completar)",
+      "Modelo": "G27QC",
+      "Pulgadas": "27\"",
+      "Tipo de Panel": "VA",
+      "Resolución": "2‎560x1440",
+      "Brillo Máximo": "250cd/m2",
+      "Contraste": "3000:1",
+      "Tiempo de Respuesta": "1ms",
+      "Soporte VESA": "SI",
+      "Cantidad Puertos USB Tipo A": "2",
+      "Cantidad Puertos USB Tipo C": "0",
+      "Cantidad Puertos HDMI": "2",
+      "Cantidad Puertos VGA": "0",
+      "Cantidad Puertos Display Port": "1",
+      "Tasa de frecuencia de refresco": "165Hz",
+      "Diseño de Pantalla": "Curvo",
+      "Color": "Negro",
+      "Altavoz Interno": "SI",
+      "Angulo de Visión": "178°/178°",
+      "Relacion de Aspecto": "16:9"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sku": "83JE002VAR",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "83JE002VAR",
+    "Marca": "LENOVO",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Not Lenovo LOQ 15IRX10 I7 24G 1T RTX5050 W11",
+    "Procesador": "Intel Core i7-12650HX",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "FHD (1920 x 1080)",
+    "Memoria Ram": "24 GB DDR5-4800 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "1 TB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "NVIDIA GeForce RTX 5050 Laptop GPU"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 83JE002VAR | Marca: LENOVO | Linea: NOTEBOOKS CONSUMO | Detalles: Not Lenovo LOQ 15IRX10 I7 24G 1T RTX5050 W11 | Procesador: Intel Core i7-12650HX | Tamaño De Pantalla: 15.6\" | Resolucion: FHD (1920 x 1080) | Memoria Ram: 24 GB DDR5-4800 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 64 GB | Almacenamiento: 1 TB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: NVIDIA GeForce RTX 5050 Laptop GPU"
+}

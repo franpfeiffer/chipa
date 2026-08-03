@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -c \"import starlette, importlib.metadata as m; print\\('starlette', m.version\\('starlette'\\)\\)\")",
+      "Bash(npm -v)",
+      "Bash(npm install *)",
+      "Bash(chmod +x bridge/run.sh)",
+      "Bash(curl -sf http://127.0.0.1:11434/api/tags)",
+      "Bash(ollama list *)",
+      "Bash(CHIPA_TOKEN=test123 /Users/fran/work/chipa/.venv/bin/python bridge/server.py)",
+      "Bash(curl -s http://127.0.0.1:8787/health)",
+      "Bash(curl -s -H 'X-Chipa-Token: test123' http://127.0.0.1:8787/info)",
+      "Bash(curl -s http://127.0.0.1:8787/info)",
+      "Read(//tmp/claude-501/-Users-fran-work-chipa/4fd06640-3737-4014-ad2f-4407986c4628/scratchpad/**)",
+      "Bash(python3 -)",
+      "Bash(curl -sN -X POST http://127.0.0.1:8787/chat -H 'Content-Type: application/json' -H 'X-Chipa-Token: test123' -d '{\"messages\":[{\"role\":\"user\",\"content\":\"specs del 5600X, formato lista\"}]}' --max-time 240)",
+      "Bash(./bot.sh)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(bun --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(curl -s --max-time 15 -A \"Mozilla/5.0\" https://pcpartpicker.com/robots.txt)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}

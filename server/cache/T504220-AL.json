@@ -1,0 +1,18 @@
+{
+  "sku": "T504220-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T504220-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 504 Cian",
+    "Modelo/Serie": "504",
+    "Color": "Cian",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "6.000",
+    "Impresoras Compatibles": "L4150, L4160, L6161, L6171, L6191"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T504220-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 504 Cian | Modelo/Serie: 504 | Color: Cian | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 6.000 | Impresoras Compatibles: L4150, L4160, L6161, L6171, L6191"
+}

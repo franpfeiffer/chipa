@@ -1,0 +1,18 @@
+{
+  "sku": "W2002A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2002A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 658A Amarillo",
+    "Modelo/Serie": "658A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "6.000",
+    "Impresoras Compatibles": "HP LJ Ent M653, M682"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2002A | Marca: Hp | Detalle presea: Tóner HP 658A Amarillo | Modelo/Serie: 658A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 6.000 | Impresoras Compatibles: HP LJ Ent M653, M682"
+}

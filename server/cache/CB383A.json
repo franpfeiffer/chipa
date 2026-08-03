@@ -1,0 +1,18 @@
+{
+  "sku": "CB383A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CB383A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 824A Magenta",
+    "Modelo/Serie": "824",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "21.000",
+    "Impresoras Compatibles": "HP Color LJ CP6015/CM6030/CM6040"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CB383A | Marca: Hp | Detalle presea: Tóner HP 824A Magenta | Modelo/Serie: 824 | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 21.000 | Impresoras Compatibles: HP Color LJ CP6015/CM6030/CM6040"
+}

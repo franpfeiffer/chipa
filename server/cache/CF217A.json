@@ -1,0 +1,18 @@
+{
+  "sku": "CF217A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF217A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 17A Negro",
+    "Modelo/Serie": "17A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "HP LJ Pro M102a/w, M130a/fn/fw/nw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF217A | Marca: Hp | Detalle presea: Tóner HP 17A Negro | Modelo/Serie: 17A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: HP LJ Pro M102a/w, M130a/fn/fw/nw"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "CF500A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF500A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 202A Negro",
+    "Modelo/Serie": "202A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.400",
+    "Impresoras Compatibles": "HP LJ Pro M254dw, M281cdw/fdw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF500A | Marca: Hp | Detalle presea: Tóner HP 202A Negro | Modelo/Serie: 202A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.400 | Impresoras Compatibles: HP LJ Pro M254dw, M281cdw/fdw"
+}

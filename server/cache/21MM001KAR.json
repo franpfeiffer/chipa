@@ -1,0 +1,25 @@
+{
+  "sku": "21MM001KAR",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "21MM001KAR",
+    "Marca": "LENOVO",
+    "Linea": "NOTEBOOKS CORPORATIVO",
+    "Detalles": "Not Lenovo T14-Intel, ULT7-155U, 16GB, 512 SSD, W1",
+    "Procesador": "Intel Core Ultra 7 155U",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "WUXGA (1920 x 1200)",
+    "Memoria Ram": "16 GB DDR5-5600 MHz",
+    "Slots De Memoria": "1 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel Integrados"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 21MM001KAR | Marca: LENOVO | Linea: NOTEBOOKS CORPORATIVO | Detalles: Not Lenovo T14-Intel, ULT7-155U, 16GB, 512 SSD, W1 | Procesador: Intel Core Ultra 7 155U | Tamaño De Pantalla: 14'' | Resolucion: WUXGA (1920 x 1200) | Memoria Ram: 16 GB DDR5-5600 MHz | Slots De Memoria: 1 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 64 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel Integrados"
+}

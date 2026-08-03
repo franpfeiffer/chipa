@@ -1,0 +1,18 @@
+{
+  "sku": "CZ104AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ104AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 662 Color",
+    "Modelo/Serie": "662 Estandar",
+    "Color": "Tricolor",
+    "Volumen (ml)": "2 ml",
+    "Rendimiento (Páginas Aprox.)": "100",
+    "Impresoras Compatibles": "HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ104AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 662 Color | Modelo/Serie: 662 Estandar | Color: Tricolor | Volumen (ml): 2 ml | Rendimiento (Páginas Aprox.): 100 | Impresoras Compatibles: HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+}

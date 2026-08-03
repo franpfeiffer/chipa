@@ -1,0 +1,18 @@
+{
+  "sku": "CF280X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF280X",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 80X Negro",
+    "Modelo/Serie": "80X",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "6.900",
+    "Impresoras Compatibles": "HP LJ Pro 400 M401/M425"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF280X | Marca: Hp | Detalle presea: Tóner HP 80X Negro | Modelo/Serie: 80X | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 6.900 | Impresoras Compatibles: HP LJ Pro 400 M401/M425"
+}

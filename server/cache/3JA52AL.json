@@ -1,0 +1,18 @@
+{
+  "sku": "3JA52AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3JA52AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 964 Amarillo",
+    "Modelo/Serie": "964 Estándar",
+    "Color": "Amarillo",
+    "Volumen (ml)": "10.70 ml",
+    "Rendimiento (Páginas Aprox.)": "700",
+    "Impresoras Compatibles": "HP OfficeJet Pro 9010, 9020 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3JA52AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 964 Amarillo | Modelo/Serie: 964 Estándar | Color: Amarillo | Volumen (ml): 10.70 ml | Rendimiento (Páginas Aprox.): 700 | Impresoras Compatibles: HP OfficeJet Pro 9010, 9020 series."
+}

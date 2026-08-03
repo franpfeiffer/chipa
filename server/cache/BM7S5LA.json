@@ -1,0 +1,25 @@
+{
+  "sku": "BM7S5LA",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "BM7S5LA",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Notebook HP i5-1334U 16GB 512GB Windows 11 Home",
+    "Procesador": "Intel Core i5-1334U",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "FHD (1920 x 1080)",
+    "Memoria Ram": "16 GB  DDR4-3200 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "16 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel Iris Xe"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: BM7S5LA | Marca: HP | Linea: NOTEBOOKS CONSUMO | Detalles: Notebook HP i5-1334U 16GB 512GB Windows 11 Home | Procesador: Intel Core i5-1334U | Tamaño De Pantalla: 15.6\" | Resolucion: FHD (1920 x 1080) | Memoria Ram: 16 GB  DDR4-3200 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 16 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel Iris Xe"
+}

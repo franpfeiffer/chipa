@@ -1,0 +1,18 @@
+{
+  "sku": "CF287A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF287A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 87A Negro",
+    "Modelo/Serie": "87A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "8.550",
+    "Impresoras Compatibles": "HP LJ Ent M506/M527"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF287A | Marca: Hp | Detalle presea: Tóner HP 87A Negro | Modelo/Serie: 87A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 8.550 | Impresoras Compatibles: HP LJ Ent M506/M527"
+}

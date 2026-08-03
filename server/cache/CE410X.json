@@ -1,0 +1,18 @@
+{
+  "sku": "CE410X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE410X",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 305X Negro LaserJet",
+    "Modelo/Serie": "305X",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "4.000",
+    "Impresoras Compatibles": "HP LJ Pro M375/M451/M475"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE410X | Marca: N/D | Detalle presea: Cartucho de toner 305X Negro LaserJet | Modelo/Serie: 305X | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 4.000 | Impresoras Compatibles: HP LJ Pro M375/M451/M475"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "3JA54AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3JA54AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 964XL Cian",
+    "Modelo/Serie": "964 XL",
+    "Color": "Cian",
+    "Volumen (ml)": "22.77 ml",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "HP OfficeJet Pro 9010, 9020 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3JA54AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 964XL Cian | Modelo/Serie: 964 XL | Color: Cian | Volumen (ml): 22.77 ml | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: HP OfficeJet Pro 9010, 9020 series."
+}

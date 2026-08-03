@@ -1,0 +1,18 @@
+{
+  "sku": "CN055AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN055AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 933XL Magenta",
+    "Modelo/Serie": "933 XL",
+    "Color": "Magenta",
+    "Volumen (ml)": "9 ml",
+    "Rendimiento (Páginas Aprox.)": "825",
+    "Impresoras Compatibles": "HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN055AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 933XL Magenta | Modelo/Serie: 933 XL | Color: Magenta | Volumen (ml): 9 ml | Rendimiento (Páginas Aprox.): 825 | Impresoras Compatibles: HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+}

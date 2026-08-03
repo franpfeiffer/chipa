@@ -1,0 +1,25 @@
+{
+  "sku": "81U53LT",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "81U53LT",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CORPORATIVO",
+    "Detalles": "Notebook HP 255G10 R3-7330U 15 8GB/256SSD FreeDos",
+    "Procesador": "AMD Ryzen 3 7330U",
+    "Tamaño De Pantalla": "15,6´´",
+    "Resolucion": "HD (1366 x 768)",
+    "Memoria Ram": "8 GB DDR4-3200 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "1 SODIMM",
+    "Memoria Maxima Soportada": "16GB",
+    "Almacenamiento": "256 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "FreeDOS 3.0",
+    "Placa De Video": "AMD Radeon"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 81U53LT | Marca: HP | Linea: NOTEBOOKS CORPORATIVO | Detalles: Notebook HP 255G10 R3-7330U 15 8GB/256SSD FreeDos | Procesador: AMD Ryzen 3 7330U | Tamaño De Pantalla: 15,6´´ | Resolucion: HD (1366 x 768) | Memoria Ram: 8 GB DDR4-3200 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 1 SODIMM | Memoria Maxima Soportada: 16GB | Almacenamiento: 256 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: FreeDOS 3.0 | Placa De Video: AMD Radeon"
+}

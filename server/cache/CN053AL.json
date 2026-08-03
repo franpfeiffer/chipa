@@ -1,0 +1,18 @@
+{
+  "sku": "CN053AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN053AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 932XL Negro",
+    "Modelo/Serie": "932 XL",
+    "Color": "Negro",
+    "Volumen (ml)": "22,50 ml",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN053AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 932XL Negro | Modelo/Serie: 932 XL | Color: Negro | Volumen (ml): 22,50 ml | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP OfficeJet 6100, 6600, 6700, 7110, 7510, 7610."
+}

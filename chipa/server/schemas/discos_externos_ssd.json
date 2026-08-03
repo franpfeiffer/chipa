@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "discos externos ssd",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Capacidad",
+    "Interfaz de Conexión",
+    "Velocidad de Lectura",
+    "Velocidad de Escritura",
+    "Adaptador Incluido",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Capacidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Interfaz de Conexión": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad de Lectura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad de Escritura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Adaptador Incluido": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

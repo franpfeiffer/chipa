@@ -1,0 +1,18 @@
+{
+  "sku": "TN1060",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "TN1060",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner TN-1060 Negro LaserJet",
+    "Modelo/Serie": "TN-1060",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "Brother HL-1110/1212W, DCP-1510/1617NW"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: TN1060 | Marca: N/D | Detalle presea: Cartucho de toner TN-1060 Negro LaserJet | Modelo/Serie: TN-1060 | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: Brother HL-1110/1212W, DCP-1510/1617NW"
+}

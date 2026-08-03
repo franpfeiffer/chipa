@@ -1,0 +1,18 @@
+{
+  "sku": "T534120-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T534120-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 534 Negro",
+    "Modelo/Serie": "534",
+    "Color": "Negro",
+    "Volumen (ml)": "120 ml",
+    "Rendimiento (Páginas Aprox.)": "7.500",
+    "Impresoras Compatibles": "L15150, L15160, L15180"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T534120-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 534 Negro | Modelo/Serie: 534 | Color: Negro | Volumen (ml): 120 ml | Rendimiento (Páginas Aprox.): 7.500 | Impresoras Compatibles: L15150, L15160, L15180"
+}

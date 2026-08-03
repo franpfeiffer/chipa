@@ -1,0 +1,18 @@
+{
+  "sku": "3JA53AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3JA53AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 964 Negro",
+    "Modelo/Serie": "964 Estándar",
+    "Color": "Negro",
+    "Volumen (ml)": "24,09 ml",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP OfficeJet Pro 9010, 9020 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3JA53AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 964 Negro | Modelo/Serie: 964 Estándar | Color: Negro | Volumen (ml): 24,09 ml | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP OfficeJet Pro 9010, 9020 series."
+}

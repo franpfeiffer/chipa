@@ -1,0 +1,18 @@
+{
+  "sku": "W2310A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2310A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 215A Negro",
+    "Modelo/Serie": "312A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.050",
+    "Impresoras Compatibles": "HP LJ Pro M454, M479"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2310A | Marca: Hp | Detalle presea: Tóner HP 215A Negro | Modelo/Serie: 312A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.050 | Impresoras Compatibles: HP LJ Pro M454, M479"
+}

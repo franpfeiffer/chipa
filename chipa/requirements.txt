@@ -1,0 +1,5 @@
+fastmcp>=3.0
+ollama>=0.4
+httpx
+beautifulsoup4
+jsonschema

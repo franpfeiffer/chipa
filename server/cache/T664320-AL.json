@@ -1,0 +1,18 @@
+{
+  "sku": "T664320-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T664320-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 664 Magenta",
+    "Modelo/Serie": "664",
+    "Color": "Magenta",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "6.500",
+    "Impresoras Compatibles": "L120, L200, L355, L555, L310, etc."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T664320-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 664 Magenta | Modelo/Serie: 664 | Color: Magenta | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 6.500 | Impresoras Compatibles: L120, L200, L355, L555, L310, etc."
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "CF279A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF279A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 79A Negro",
+    "Modelo/Serie": "79A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP LJ Pro M12a/w, M26a/nw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF279A | Marca: Hp | Detalle presea: Tóner HP 79A Negro | Modelo/Serie: 79A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP LJ Pro M12a/w, M26a/nw"
+}

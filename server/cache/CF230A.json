@@ -1,0 +1,18 @@
+{
+  "sku": "CF230A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF230A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 30A Negro",
+    "Modelo/Serie": "30A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "HP LJ Pro M203dn/dw, M227fdn/fdw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF230A | Marca: Hp | Detalle presea: Tóner HP 30A Negro | Modelo/Serie: 30A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: HP LJ Pro M203dn/dw, M227fdn/fdw"
+}

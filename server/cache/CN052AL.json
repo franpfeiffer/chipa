@@ -1,0 +1,18 @@
+{
+  "sku": "CN052AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN052AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 951 Amarillo",
+    "Modelo/Serie": "951 Estándar",
+    "Color": "Amarillo",
+    "Volumen (ml)": "8 ml",
+    "Rendimiento (Páginas Aprox.)": "700",
+    "Impresoras Compatibles": "HP OfficeJet Pro 8100, 8600, 8610, 8620."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN052AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 951 Amarillo | Modelo/Serie: 951 Estándar | Color: Amarillo | Volumen (ml): 8 ml | Rendimiento (Páginas Aprox.): 700 | Impresoras Compatibles: HP OfficeJet Pro 8100, 8600, 8610, 8620."
+}

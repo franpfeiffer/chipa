@@ -1,0 +1,18 @@
+{
+  "sku": "CZ105AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ105AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 662XL Negro",
+    "Modelo/Serie": "662 XL",
+    "Color": "Negro",
+    "Volumen (ml)": "6,5 ml",
+    "Rendimiento (Páginas Aprox.)": "360",
+    "Impresoras Compatibles": "HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ105AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 662XL Negro | Modelo/Serie: 662 XL | Color: Negro | Volumen (ml): 6,5 ml | Rendimiento (Páginas Aprox.): 360 | Impresoras Compatibles: HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+}

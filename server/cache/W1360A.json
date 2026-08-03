@@ -1,0 +1,18 @@
+{
+  "sku": "W1360A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W1360A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 136A Negro",
+    "Modelo/Serie": "136A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.150",
+    "Impresoras Compatibles": "HP LJ MFP M234"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W1360A | Marca: Hp | Detalle presea: Tóner HP 136A Negro | Modelo/Serie: 136A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.150 | Impresoras Compatibles: HP LJ MFP M234"
+}

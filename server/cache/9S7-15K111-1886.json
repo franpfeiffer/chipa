@@ -1,0 +1,25 @@
+{
+  "sku": "9S7-15K111-1886",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "9S7-15K111-1886",
+    "Marca": "MSI",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Notebook MSI Cyborg 15 A13UDX Intel I5-13420H 15.6 16GB DDR5 512GB NVMe RTX 3050 W11 Home",
+    "Procesador": "Intel Core i5-13420H",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "Full HD (1920x1080)",
+    "Memoria Ram": "16 GB DDR5-4800 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 9S7-15K111-1886 | Marca: MSI | Linea: NOTEBOOKS CONSUMO | Detalles: Notebook MSI Cyborg 15 A13UDX Intel I5-13420H 15.6 16GB DDR5 512GB NVMe RTX 3050 W11 Home | Procesador: Intel Core i5-13420H | Tamaño De Pantalla: 15.6\" | Resolucion: Full HD (1920x1080) | Memoria Ram: 16 GB DDR5-4800 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 64 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: NVIDIA GeForce RTX 3050 Laptop GPU"
+}

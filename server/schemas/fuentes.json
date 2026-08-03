@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fuentes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Certificación",
+    "Potencia",
+    "Factor de Forma",
+    "Tamaño del Fan Cooler",
+    "Anclaje de Conectores",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Certificación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Potencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño del Fan Cooler": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Anclaje de Conectores": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

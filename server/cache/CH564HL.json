@@ -1,0 +1,18 @@
+{
+  "sku": "CH564HL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CH564HL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 122XL Color",
+    "Modelo/Serie": "122 XL",
+    "Color": "Negro",
+    "Volumen (ml)": "6 ml",
+    "Rendimiento (Páginas Aprox.)": "330",
+    "Impresoras Compatibles": "HP DJ 1000, 1050, 2050, 3050."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CH564HL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 122XL Color | Modelo/Serie: 122 XL | Color: Negro | Volumen (ml): 6 ml | Rendimiento (Páginas Aprox.): 330 | Impresoras Compatibles: HP DJ 1000, 1050, 2050, 3050."
+}

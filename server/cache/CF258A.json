@@ -1,0 +1,18 @@
+{
+  "sku": "CF258A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF258A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 58A Negro",
+    "Modelo/Serie": "58A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "3.000",
+    "Impresoras Compatibles": "HP LJ Pro M404n/dn/dw, M428dw/fdn/fdw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF258A | Marca: Hp | Detalle presea: Tóner HP 58A Negro | Modelo/Serie: 58A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 3.000 | Impresoras Compatibles: HP LJ Pro M404n/dn/dw, M428dw/fdn/fdw"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "CN046AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CN046AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 951XL Cian",
+    "Modelo/Serie": "951 XL",
+    "Color": "Cian",
+    "Volumen (ml)": "24 ml",
+    "Rendimiento (Páginas Aprox.)": "1.500",
+    "Impresoras Compatibles": "HP OfficeJet Pro 251dw, 276dw, 8100, 8600, 8610, 8620."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CN046AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 951XL Cian | Modelo/Serie: 951 XL | Color: Cian | Volumen (ml): 24 ml | Rendimiento (Páginas Aprox.): 1.500 | Impresoras Compatibles: HP OfficeJet Pro 251dw, 276dw, 8100, 8600, 8610, 8620."
+}

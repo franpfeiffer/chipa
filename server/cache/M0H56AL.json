@@ -1,0 +1,18 @@
+{
+  "sku": "M0H56AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "M0H56AL",
+    "Marca": "Hp",
+    "Detalle presea": "Botella de Tinta HP GT 52 Amarillo",
+    "Modelo/Serie": "GT52",
+    "Color": "Amarillo",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "8.000 (Combinado)",
+    "Impresoras Compatibles": "HP Smart Tank 500/600 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: M0H56AL | Marca: Hp | Detalle presea: Botella de Tinta HP GT 52 Amarillo | Modelo/Serie: GT52 | Color: Amarillo | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 8.000 (Combinado) | Impresoras Compatibles: HP Smart Tank 500/600 series."
+}

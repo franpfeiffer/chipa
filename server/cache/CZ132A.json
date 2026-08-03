@@ -1,0 +1,18 @@
+{
+  "sku": "CZ132A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ132A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 711 Amarillo",
+    "Modelo/Serie": "711",
+    "Color": "Amarillo",
+    "Volumen (ml)": "29 ml",
+    "Rendimiento (Páginas Aprox.)": "800",
+    "Impresoras Compatibles": "HP DesignJet T120, T125, T130, T520, T525, T530."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ132A | Marca: Hp | Detalle presea: Cartucho de Tinta HP 711 Amarillo | Modelo/Serie: 711 | Color: Amarillo | Volumen (ml): 29 ml | Rendimiento (Páginas Aprox.): 800 | Impresoras Compatibles: HP DesignJet T120, T125, T130, T520, T525, T530."
+}

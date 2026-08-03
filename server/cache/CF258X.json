@@ -1,0 +1,18 @@
+{
+  "sku": "CF258X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF258X",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 58X Negro",
+    "Modelo/Serie": "58X",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "10.000",
+    "Impresoras Compatibles": "HP LJ Pro M404n/dn/dw, M428dw/fdn/fdw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF258X | Marca: Hp | Detalle presea: Tóner HP 58X Negro | Modelo/Serie: 58X | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 10.000 | Impresoras Compatibles: HP LJ Pro M404n/dn/dw, M428dw/fdn/fdw"
+}

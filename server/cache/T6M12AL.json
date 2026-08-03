@@ -1,0 +1,18 @@
+{
+  "sku": "T6M12AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T6M12AL",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de tinta 904XL Amarillo",
+    "Modelo/Serie": "904XL",
+    "Color": "Amarillo",
+    "Volumen (ml)": "9,5 ml",
+    "Rendimiento (Páginas Aprox.)": "825",
+    "Impresoras Compatibles": "HP DesignJet T920, T930, T1500, T2500."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T6M12AL | Marca: N/D | Detalle presea: Cartucho de tinta 904XL Amarillo | Modelo/Serie: 904XL | Color: Amarillo | Volumen (ml): 9,5 ml | Rendimiento (Páginas Aprox.): 825 | Impresoras Compatibles: HP DesignJet T920, T930, T1500, T2500."
+}

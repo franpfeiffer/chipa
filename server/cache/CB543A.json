@@ -1,0 +1,18 @@
+{
+  "sku": "CB543A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CB543A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 125A Magenta",
+    "Modelo/Serie": "125A",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.400",
+    "Impresoras Compatibles": "HP LJ CP1215/CP1515/CM1312"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CB543A | Marca: Hp | Detalle presea: Tóner HP 125A Magenta | Modelo/Serie: 125A | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.400 | Impresoras Compatibles: HP LJ CP1215/CP1515/CM1312"
+}

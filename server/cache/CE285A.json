@@ -1,0 +1,18 @@
+{
+  "sku": "CE285A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE285A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 85A Negro",
+    "Modelo/Serie": "85A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "HP LJ Pro P1102/M1132/M1212"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE285A | Marca: Hp | Detalle presea: Tóner HP 85A Negro | Modelo/Serie: 85A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: HP LJ Pro P1102/M1132/M1212"
+}

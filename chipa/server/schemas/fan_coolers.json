@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fan coolers",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Tamaño del Fan Cooler",
+    "Velocidad",
+    "Controlador Incluido",
+    "Unidades x Kit",
+    "Iluminación",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tamaño del Fan Cooler": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Controlador Incluido": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Unidades x Kit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Iluminación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

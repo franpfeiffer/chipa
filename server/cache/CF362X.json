@@ -1,0 +1,18 @@
+{
+  "sku": "CF362X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF362X",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de tóner 508X Amarillo Alto Rendimiento",
+    "Modelo/Serie": "508X",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "9.500",
+    "Impresoras Compatibles": "HP LJ Ent M552/M553/M577"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF362X | Marca: N/D | Detalle presea: Cartucho de tóner 508X Amarillo Alto Rendimiento | Modelo/Serie: 508X | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 9.500 | Impresoras Compatibles: HP LJ Ent M552/M553/M577"
+}

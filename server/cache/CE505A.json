@@ -1,0 +1,18 @@
+{
+  "sku": "CE505A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE505A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 05A Negro",
+    "Modelo/Serie": "05A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "2.300",
+    "Impresoras Compatibles": "HP LJ P2035/P2055"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE505A | Marca: Hp | Detalle presea: Tóner HP 05A Negro | Modelo/Serie: 05A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 2.300 | Impresoras Compatibles: HP LJ P2035/P2055"
+}

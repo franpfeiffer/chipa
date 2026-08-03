@@ -1,0 +1,18 @@
+{
+  "sku": "CE278AD",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE278AD",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 78A Negro",
+    "Modelo/Serie": "78A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "2.100",
+    "Impresoras Compatibles": "HP LJ Pro P1606/M1536dnf"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE278AD | Marca: Hp | Detalle presea: Tóner HP 78A Negro | Modelo/Serie: 78A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 2.100 | Impresoras Compatibles: HP LJ Pro P1606/M1536dnf"
+}

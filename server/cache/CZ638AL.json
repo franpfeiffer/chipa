@@ -1,0 +1,18 @@
+{
+  "sku": "CZ638AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ638AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 46 Color",
+    "Modelo/Serie": "122 XL",
+    "Color": "Tricolor",
+    "Volumen (ml)": "14 ml",
+    "Rendimiento (Páginas Aprox.)": "750",
+    "Impresoras Compatibles": "HP DJ 1000, 2000, 3050, 3515, 3516, 4640."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ638AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 46 Color | Modelo/Serie: 122 XL | Color: Tricolor | Volumen (ml): 14 ml | Rendimiento (Páginas Aprox.): 750 | Impresoras Compatibles: HP DJ 1000, 2000, 3050, 3515, 3516, 4640."
+}

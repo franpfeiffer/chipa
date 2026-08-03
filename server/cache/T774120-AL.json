@@ -1,0 +1,18 @@
+{
+  "sku": "T774120-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T774120-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 774 Negro",
+    "Modelo/Serie": "774",
+    "Color": "Negro",
+    "Volumen (ml)": "140 ml",
+    "Rendimiento (Páginas Aprox.)": "6.000",
+    "Impresoras Compatibles": "M105, M205 (Láser Mono Similares)"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T774120-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 774 Negro | Modelo/Serie: 774 | Color: Negro | Volumen (ml): 140 ml | Rendimiento (Páginas Aprox.): 6.000 | Impresoras Compatibles: M105, M205 (Láser Mono Similares)"
+}

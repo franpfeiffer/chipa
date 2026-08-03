@@ -1,0 +1,18 @@
+{
+  "sku": "CF361X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF361X",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de tóner 508X Cian Alto Rendimiento",
+    "Modelo/Serie": "508X",
+    "Color": "Cian",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "9.500",
+    "Impresoras Compatibles": "HP LJ Ent M552/M553/M577"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF361X | Marca: N/D | Detalle presea: Cartucho de tóner 508X Cian Alto Rendimiento | Modelo/Serie: 508X | Color: Cian | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 9.500 | Impresoras Compatibles: HP LJ Ent M552/M553/M577"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "T524420-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T524420-AL",
+    "Marca": "N/D",
+    "Detalle presea": "Botella de tinta 524 yelow para L15150, L15160",
+    "Modelo/Serie": "524",
+    "Color": "Amarillo",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "6.000",
+    "Impresoras Compatibles": "L6270, L6275, L6290, L6490"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T524420-AL | Marca: N/D | Detalle presea: Botella de tinta 524 yelow para L15150, L15160 | Modelo/Serie: 524 | Color: Amarillo | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 6.000 | Impresoras Compatibles: L6270, L6275, L6290, L6490"
+}

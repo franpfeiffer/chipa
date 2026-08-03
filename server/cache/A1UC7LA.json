@@ -1,0 +1,25 @@
+{
+  "sku": "A1UC7LA",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "A1UC7LA",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "NB HP Pavilion Plus U5-125H 14 16GB/512 W11h",
+    "Procesador": "Intel Core Ultra 5 125H",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "2.8K (2880 x 1800)",
+    "Memoria Ram": "16 GB LPDDR5X-6400 MHz",
+    "Slots De Memoria": "Mem Soldada",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "16 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel Arc"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: A1UC7LA | Marca: HP | Linea: NOTEBOOKS CONSUMO | Detalles: NB HP Pavilion Plus U5-125H 14 16GB/512 W11h | Procesador: Intel Core Ultra 5 125H | Tamaño De Pantalla: 14'' | Resolucion: 2.8K (2880 x 1800) | Memoria Ram: 16 GB LPDDR5X-6400 MHz | Slots De Memoria: Mem Soldada | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 16 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel Arc"
+}

@@ -1,0 +1,18 @@
+{
+  "sku": "Q2612A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "Q2612A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 12A Negro",
+    "Modelo/Serie": "12A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "2.000",
+    "Impresoras Compatibles": "HP LJ 1010, 1018, 1020, 3015, 3050"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: Q2612A | Marca: Hp | Detalle presea: Tóner HP 12A Negro | Modelo/Serie: 12A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 2.000 | Impresoras Compatibles: HP LJ 1010, 1018, 1020, 3015, 3050"
+}

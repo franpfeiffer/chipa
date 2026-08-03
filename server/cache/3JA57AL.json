@@ -1,0 +1,18 @@
+{
+  "sku": "3JA57AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3JA57AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 964XL Negro",
+    "Modelo/Serie": "964 XL",
+    "Color": "Magenta",
+    "Volumen (ml)": "47,86 ml",
+    "Rendimiento (Páginas Aprox.)": "2.000",
+    "Impresoras Compatibles": "HP OfficeJet Pro 9010, 9020 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3JA57AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 964XL Negro | Modelo/Serie: 964 XL | Color: Magenta | Volumen (ml): 47,86 ml | Rendimiento (Páginas Aprox.): 2.000 | Impresoras Compatibles: HP OfficeJet Pro 9010, 9020 series."
+}

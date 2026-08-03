@@ -1,0 +1,18 @@
+{
+  "sku": "W2303A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W2303A",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP 230A Magenta LaserJet",
+    "Modelo/Serie": "312A",
+    "Color": "Magenta",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.800",
+    "Impresoras Compatibles": "HP LJ Pro M454, M479"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W2303A | Marca: Hp | Detalle presea: Toner HP 230A Magenta LaserJet | Modelo/Serie: 312A | Color: Magenta | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.800 | Impresoras Compatibles: HP LJ Pro M454, M479"
+}

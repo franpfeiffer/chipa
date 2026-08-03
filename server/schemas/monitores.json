@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "monitores",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Pulgadas",
+    "Tipo de Panel",
+    "Resolución",
+    "Brillo Máximo",
+    "Contraste",
+    "Tiempo de Respuesta",
+    "Soporte VESA",
+    "Cantidad Puertos USB Tipo A",
+    "Cantidad Puertos USB Tipo C",
+    "Cantidad Puertos HDMI",
+    "Cantidad Puertos VGA",
+    "Cantidad Puertos Display Port",
+    "Tasa de frecuencia de refresco",
+    "Diseño de Pantalla",
+    "Color",
+    "Altavoz Interno",
+    "Angulo de Visión",
+    "Relacion de Aspecto"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Pulgadas": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo de Panel": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Resolución": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Brillo Máximo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Contraste": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tiempo de Respuesta": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Soporte VESA": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad Puertos USB Tipo A": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad Puertos USB Tipo C": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad Puertos HDMI": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad Puertos VGA": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad Puertos Display Port": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tasa de frecuencia de refresco": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Diseño de Pantalla": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Altavoz Interno": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Angulo de Visión": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Relacion de Aspecto": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

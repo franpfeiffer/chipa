@@ -1,0 +1,25 @@
+{
+  "sku": "9S7D7AT",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "9S7D7AT",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CORPORATIVO",
+    "Detalles": "HP Notebook 250G9 15 i5-1235U8G/512G W11 Home",
+    "Procesador": "Intel Core i5-1235U",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "HD (1366 x 768)",
+    "Memoria Ram": "8 GB DDR4-3200 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "1 SODIMM",
+    "Memoria Maxima Soportada": "32 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel Iris Xe"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 9S7D7AT | Marca: HP | Linea: NOTEBOOKS CORPORATIVO | Detalles: HP Notebook 250G9 15 i5-1235U8G/512G W11 Home | Procesador: Intel Core i5-1235U | Tamaño De Pantalla: 15.6\" | Resolucion: HD (1366 x 768) | Memoria Ram: 8 GB DDR4-3200 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 1 SODIMM | Memoria Maxima Soportada: 32 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel Iris Xe"
+}

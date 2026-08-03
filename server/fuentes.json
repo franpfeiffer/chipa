@@ -1,0 +1,19 @@
+{
+  "dominios_permitidos": [
+    "ark.intel.com",
+    "intel.com",
+    "amd.com",
+    "kingston.com",
+    "techpowerup.com",
+    "gskill.com",
+    "corsair.com",
+    "crucial.com",
+    "icecat.biz",
+    "asus.com",
+    "msi.com",
+    "gigabyte.com",
+    "wd.com",
+    "seagate.com"
+  ],
+  "busquedas_sugeridas": []
+}

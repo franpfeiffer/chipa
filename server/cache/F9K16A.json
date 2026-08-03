@@ -1,0 +1,18 @@
+{
+  "sku": "F9K16A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "F9K16A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta Plotter HP 728 Magenta",
+    "Modelo/Serie": "732",
+    "Color": "Magenta",
+    "Volumen (ml)": "300 ml",
+    "Rendimiento (Páginas Aprox.)": "N/D",
+    "Impresoras Compatibles": "HP DesignJet T830, T730."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: F9K16A | Marca: Hp | Detalle presea: Cartucho de Tinta Plotter HP 728 Magenta | Modelo/Serie: 732 | Color: Magenta | Volumen (ml): 300 ml | Rendimiento (Páginas Aprox.): N/D | Impresoras Compatibles: HP DesignJet T830, T730."
+}

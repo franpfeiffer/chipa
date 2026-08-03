@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "motherboards desktop",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Chipsets Series",
+    "Chipset",
+    "Socket",
+    "Factor de Forma",
+    "Overclock Desbloqueado",
+    "Tipo de Memoria RAM",
+    "Factor de Forma de Memoria RAM",
+    "Cantidad de Slots de Memoria RAM",
+    "Versión de PCI Express",
+    "Cantidad de Puertos SATA",
+    "Cantidad de Puertos M.2",
+    "WIFI",
+    "BLUETOOTH",
+    "Puertos USB TIPO A (Panel Trasero)",
+    "Puertos USB TIPO C (Panel Trasero)",
+    "Puertos DISPLAYPORT",
+    "Puertos HDMI",
+    "Puertos D-Sub",
+    "Puertos DVI-D",
+    "Puertos DVI-I",
+    "FLASH BIOS BUTTON"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Chipsets Series": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Chipset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Socket": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Overclock Desbloqueado": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Tipo de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad de Slots de Memoria RAM": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Versión de PCI Express": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad de Puertos SATA": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Cantidad de Puertos M.2": {
+      "type": "string",
+      "minLength": 1
+    },
+    "WIFI": {
+      "type": "string",
+      "minLength": 1
+    },
+    "BLUETOOTH": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos USB TIPO A (Panel Trasero)": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos USB TIPO C (Panel Trasero)": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DISPLAYPORT": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos HDMI": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos D-Sub": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DVI-D": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Puertos DVI-I": {
+      "type": "string",
+      "minLength": 1
+    },
+    "FLASH BIOS BUTTON": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

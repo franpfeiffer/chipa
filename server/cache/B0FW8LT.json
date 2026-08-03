@@ -1,0 +1,25 @@
+{
+  "sku": "B0FW8LT",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "B0FW8LT",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CORPORATIVO",
+    "Detalles": "Notebook HP PB 440G11 14 Intel U5 8GB/512 Win11P",
+    "Procesador": "Intel Core Ultra 5 125U",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "WUXGA (1920 x 1200)",
+    "Memoria Ram": "8 GB DDR5-5600 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "1 SODIMM",
+    "Memoria Maxima Soportada": "32GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Pro",
+    "Placa De Video": "Intel Integrados"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: B0FW8LT | Marca: HP | Linea: NOTEBOOKS CORPORATIVO | Detalles: Notebook HP PB 440G11 14 Intel U5 8GB/512 Win11P | Procesador: Intel Core Ultra 5 125U | Tamaño De Pantalla: 14'' | Resolucion: WUXGA (1920 x 1200) | Memoria Ram: 8 GB DDR5-5600 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 1 SODIMM | Memoria Maxima Soportada: 32GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Pro | Placa De Video: Intel Integrados"
+}

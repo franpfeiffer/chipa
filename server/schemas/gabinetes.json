@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "gabinetes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Factor de Forma",
+    "Material del Panel Lateral",
+    "Motherboards Compatibles",
+    "Fuentes Compatibles",
+    "Fuente Incluida",
+    "Certificación de la Fuente",
+    "Potencia de la Fuente",
+    "Iluminación",
+    "Color"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Material del Panel Lateral": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Motherboards Compatibles": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Fuentes Compatibles": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Fuente Incluida": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Certificación de la Fuente": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Potencia de la Fuente": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Iluminación": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Color": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

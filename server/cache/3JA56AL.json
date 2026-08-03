@@ -1,0 +1,18 @@
+{
+  "sku": "3JA56AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3JA56AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 964XL Amarillo",
+    "Modelo/Serie": "964 XL",
+    "Color": "Amarillo",
+    "Volumen (ml)": "22,92 ml",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "HP OfficeJet Pro 9010, 9020 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3JA56AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 964XL Amarillo | Modelo/Serie: 964 XL | Color: Amarillo | Volumen (ml): 22,92 ml | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: HP OfficeJet Pro 9010, 9020 series."
+}

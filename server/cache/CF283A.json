@@ -1,0 +1,18 @@
+{
+  "sku": "CF283A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF283A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 83A Negro",
+    "Modelo/Serie": "83A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.500",
+    "Impresoras Compatibles": "HP LJ Pro M125/M127/M201/M225"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF283A | Marca: Hp | Detalle presea: Tóner HP 83A Negro | Modelo/Serie: 83A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.500 | Impresoras Compatibles: HP LJ Pro M125/M127/M201/M225"
+}

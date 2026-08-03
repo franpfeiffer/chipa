@@ -1,0 +1,285 @@
+{
+  "_como_usar": "Este archivo es la memoria de mapeo entre NUESTRO vocabulario y el de las fuentes (Intel, AMD, fabricantes). Cada vez que se detecte que una fuente nombra distinto un atributo nuestro, agregar el termino aca. obtener_molde lo inyecta automaticamente. Editar a mano, sin miedo.",
+  "categorias": {
+    "procesadores desktop": [
+      "procesadores",
+      "cpu",
+      "micros",
+      "microprocesadores",
+      "processors"
+    ],
+    "placas de video": [
+      "gpu",
+      "tarjeta grafica",
+      "tarjetas graficas",
+      "graphics card",
+      "vga",
+      "placa de video"
+    ],
+    "memorias pc": [
+      "ram",
+      "memoria ram",
+      "ram desktop",
+      "dimm"
+    ],
+    "memorias notebook": [
+      "ram notebook",
+      "sodimm",
+      "memoria portatil"
+    ],
+    "discos internos ssd": [
+      "ssd",
+      "solid state drive",
+      "unidad de estado solido",
+      "nvme"
+    ],
+    "discos internos hdd": [
+      "hdd",
+      "disco rigido",
+      "disco duro",
+      "hard drive"
+    ],
+    "fuentes": [
+      "psu",
+      "power supply",
+      "fuente de poder",
+      "fuente de alimentacion"
+    ],
+    "gabinetes": [
+      "case",
+      "chasis",
+      "torre",
+      "tower"
+    ],
+    "cpu coolers": [
+      "disipador",
+      "cooler de procesador",
+      "heatsink",
+      "aio",
+      "watercooling"
+    ],
+    "monitores": [
+      "pantalla",
+      "display",
+      "monitor"
+    ],
+    "notebooks": [
+      "laptop",
+      "laptops",
+      "portatil",
+      "notebook"
+    ],
+    "insumos": [
+      "cartuchos",
+      "toner",
+      "tintas",
+      "consumibles de impresion"
+    ],
+    "pen drives": [
+      "usb drive",
+      "flash drive",
+      "pendrive",
+      "memoria usb"
+    ]
+  },
+  "atributos": {
+    "procesadores desktop": {
+      "Nucleos Totales": [
+        "Total Cores",
+        "# of CPU Cores",
+        "CPU Cores",
+        "Cores"
+      ],
+      "Hilos Totales": [
+        "Total Threads",
+        "# of Threads",
+        "Threads"
+      ],
+      "Frecuencia Base": [
+        "Performance-core Base Frequency",
+        "Base Clock",
+        "Base Frequency",
+        "Processor Base Frequency"
+      ],
+      "Frecuencia Máxima": [
+        "Max Turbo Frequency",
+        "Max Boost Clock",
+        "Turbo Boost",
+        "Boost Clock",
+        "Max. Boost Clock"
+      ],
+      "TDP": [
+        "Processor Base Power",
+        "Default TDP",
+        "Thermal Design Power",
+        "Maximum Turbo Power (usar Base Power, no este)"
+      ],
+      "Litografía": [
+        "Lithography",
+        "Process Node",
+        "Process Technology",
+        "CMOS"
+      ],
+      "Gráficos Integrados": [
+        "Processor Graphics",
+        "Integrated Graphics",
+        "iGPU"
+      ],
+      "Modelo de Gráficos Integrados": [
+        "Processor Graphics Model",
+        "GPU Model",
+        "Graphics Model"
+      ],
+      "Frecuencia Gráficos Integrados": [
+        "Graphics Base Frequency",
+        "Graphics Frequency",
+        "GPU Clock"
+      ],
+      "CPU Cooler Incluido": [
+        "Thermal Solution Included",
+        "Cooler Included",
+        "Bundled Cooler",
+        "Thermal Solution Specification (si dice PCG/laminar = SI)"
+      ],
+      "Tipo de Memoria RAM": [
+        "Memory Types",
+        "System Memory Type",
+        "Memory Support"
+      ],
+      "Velocidad Máxima de Memoria RAM": [
+        "Max Memory Speed",
+        "Memory Speed",
+        "System Memory Specification"
+      ],
+      "Versión de PCI Express": [
+        "PCI Express Revision",
+        "PCIe Version",
+        "PCI Express Version"
+      ],
+      "Socket": [
+        "Sockets Supported",
+        "CPU Socket",
+        "Socket Type",
+        "FCLGA equivale a LGA (ej: FCLGA1700 -> LGA1700 segun nuestro formato)"
+      ]
+    },
+    "memorias pc": {
+      "Velocidad": [
+        "Speed",
+        "Data Rate",
+        "Memory Speed",
+        "Frequency (MHz y MT/s NO son lo mismo: nuestro formato usa MT/s)"
+      ],
+      "Latencia": [
+        "CAS Latency",
+        "CL",
+        "Latency",
+        "Timings (tomar el primer numero: CL16-18-18 -> CL16)"
+      ],
+      "Voltaje": [
+        "Voltage",
+        "Operating Voltage",
+        "VDD"
+      ],
+      "Capacidad": [
+        "Capacity",
+        "Module Capacity",
+        "Size"
+      ],
+      "Formato": [
+        "Form Factor",
+        "Module Form Factor (288-pin = DIMM, 260/262-pin = SODIMM)"
+      ]
+    },
+    "placas de video": {
+      "GPU": [
+        "Graphics Processor",
+        "Chip",
+        "GPU Chip"
+      ],
+      "Microarquitectura": [
+        "Architecture",
+        "GPU Architecture"
+      ],
+      "Frecuencia Base": [
+        "Base Clock",
+        "Core Clock"
+      ],
+      "Frecuencia Maxima": [
+        "Boost Clock",
+        "Game Clock",
+        "Max Clock"
+      ],
+      "Memoria": [
+        "Memory Size",
+        "VRAM",
+        "Video Memory"
+      ],
+      "Tipo de Memoria": [
+        "Memory Type"
+      ],
+      "Bus de Memoria": [
+        "Memory Bus",
+        "Memory Interface",
+        "Bus Width"
+      ],
+      "Consumo": [
+        "TDP",
+        "TBP",
+        "Total Board Power",
+        "Power Consumption"
+      ],
+      "Conectores de Alimentacion": [
+        "Power Connectors",
+        "Supplementary Power Connectors"
+      ]
+    },
+    "notebooks": {
+      "Procesador": [
+        "CPU",
+        "Processor"
+      ],
+      "Memoria Ram": [
+        "RAM",
+        "Memory",
+        "System Memory"
+      ],
+      "Almacenamiento": [
+        "Storage",
+        "Hard Drive",
+        "SSD"
+      ],
+      "Tamaño De Pantalla": [
+        "Display Size",
+        "Screen Size"
+      ],
+      "Resolucion": [
+        "Display Resolution",
+        "Screen Resolution",
+        "Native Resolution"
+      ]
+    },
+    "insumos": {
+      "Rendimiento (Páginas Aprox.)": [
+        "Page Yield",
+        "Yield",
+        "Duty Cycle"
+      ],
+      "Volumen (ml)": [
+        "Ink Volume",
+        "Cartridge Volume"
+      ],
+      "Impresoras Compatibles": [
+        "Compatible Printers",
+        "Printer Compatibility",
+        "For Use With"
+      ]
+    }
+  },
+  "reglas_de_mapeo": [
+    "Si la fuente usa un termino de la lista de equivalencias, mapearlo al atributo NUESTRO con confianza.",
+    "Si la fuente usa un termino que NO esta en las listas pero el significado es claramente el mismo, mapearlo igual y avisar al usuario del mapeo hecho.",
+    "Si hay duda real de que dos terminos signifiquen lo mismo, NO adivinar: poner N/D y explicar que dato aparecia en la fuente con que nombre.",
+    "Los valores siempre se convierten a NUESTRO formato (el del ejemplo del molde), no al de la fuente."
+  ]
+}

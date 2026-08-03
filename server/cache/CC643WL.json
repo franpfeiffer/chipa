@@ -1,0 +1,18 @@
+{
+  "sku": "CC643WL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CC643WL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 60 Color",
+    "Modelo/Serie": "60 Estándar",
+    "Color": "Tricolor",
+    "Volumen (ml)": "4 ml",
+    "Rendimiento (Páginas Aprox.)": "165",
+    "Impresoras Compatibles": "HP DeskJet D2500, D2530, F4200 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CC643WL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 60 Color | Modelo/Serie: 60 Estándar | Color: Tricolor | Volumen (ml): 4 ml | Rendimiento (Páginas Aprox.): 165 | Impresoras Compatibles: HP DeskJet D2500, D2530, F4200 series."
+}

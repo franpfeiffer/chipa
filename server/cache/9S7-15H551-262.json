@@ -1,0 +1,25 @@
+{
+  "sku": "9S7-15H551-262",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "9S7-15H551-262",
+    "Marca": "MSI",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Notebook MSI Modern 15 H AI C2HMG Intel Core Ultra 9 285H 15.6 16GB DDR5 512GB NVMe W11 Home",
+    "Procesador": "Intel Core Ultra 9 285H",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "Full HD (1920x1080)",
+    "Memoria Ram": "16 GB DDR5-4800 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "96 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel Arc Graphics"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 9S7-15H551-262 | Marca: MSI | Linea: NOTEBOOKS CONSUMO | Detalles: Notebook MSI Modern 15 H AI C2HMG Intel Core Ultra 9 285H 15.6 16GB DDR5 512GB NVMe W11 Home | Procesador: Intel Core Ultra 9 285H | Tamaño De Pantalla: 15.6\" | Resolucion: Full HD (1920x1080) | Memoria Ram: 16 GB DDR5-4800 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 96 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel Arc Graphics"
+}

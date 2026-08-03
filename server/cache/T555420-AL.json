@@ -1,0 +1,18 @@
+{
+  "sku": "T555420-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T555420-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 555 Amarillo",
+    "Modelo/Serie": "555",
+    "Color": "Amarillo",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "6.200",
+    "Impresoras Compatibles": "L8160, L8180 (6 Colores)"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T555420-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 555 Amarillo | Modelo/Serie: 555 | Color: Amarillo | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 6.200 | Impresoras Compatibles: L8160, L8180 (6 Colores)"
+}

@@ -1,0 +1,25 @@
+{
+  "sku": "21SH0022AC",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "21SH0022AC",
+    "Marca": "LENOVO",
+    "Linea": "NOTEBOOKS CORPORATIVO",
+    "Detalles": "Not Lenovo TB 16, CORE 5_210H, 8GB, 512SSD, FREEDO",
+    "Procesador": "AMD Ryzen 5 7535HS",
+    "Tamaño De Pantalla": "16''",
+    "Resolucion": "WUXGA (1920 x 1200)",
+    "Memoria Ram": "8 GB DDR5-4800 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "1 SODIMM",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "FreeDOS",
+    "Placa De Video": "AMD Radeon 660M"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 21SH0022AC | Marca: LENOVO | Linea: NOTEBOOKS CORPORATIVO | Detalles: Not Lenovo TB 16, CORE 5_210H, 8GB, 512SSD, FREEDO | Procesador: AMD Ryzen 5 7535HS | Tamaño De Pantalla: 16'' | Resolucion: WUXGA (1920 x 1200) | Memoria Ram: 8 GB DDR5-4800 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 1 SODIMM | Memoria Maxima Soportada: 64 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: FreeDOS | Placa De Video: AMD Radeon 660M"
+}

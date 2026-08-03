@@ -1,0 +1,18 @@
+{
+  "sku": "F6V30AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "F6V30AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 664XL Color",
+    "Modelo/Serie": "664 XL",
+    "Color": "Tricolor",
+    "Volumen (ml)": "8 ml",
+    "Rendimiento (Páginas Aprox.)": "330",
+    "Impresoras Compatibles": "HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: F6V30AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 664XL Color | Modelo/Serie: 664 XL | Color: Tricolor | Volumen (ml): 8 ml | Rendimiento (Páginas Aprox.): 330 | Impresoras Compatibles: HP DJ IA 3700, 4535, 4675, 5075, 5275, 5820."
+}

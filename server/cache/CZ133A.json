@@ -1,0 +1,18 @@
+{
+  "sku": "CZ133A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ133A",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 711 Negro",
+    "Modelo/Serie": "711",
+    "Color": "Negro XL",
+    "Volumen (ml)": "80 ml",
+    "Rendimiento (Páginas Aprox.)": "2.300",
+    "Impresoras Compatibles": "HP DesignJet T120, T125, T130, T520, T525, T530."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ133A | Marca: Hp | Detalle presea: Cartucho de Tinta HP 711 Negro | Modelo/Serie: 711 | Color: Negro XL | Volumen (ml): 80 ml | Rendimiento (Páginas Aprox.): 2.300 | Impresoras Compatibles: HP DesignJet T120, T125, T130, T520, T525, T530."
+}

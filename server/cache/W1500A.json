@@ -1,0 +1,18 @@
+{
+  "sku": "W1500A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W1500A",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP 150A Black LaserJet Toner",
+    "Modelo/Serie": "150A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "975",
+    "Impresoras Compatibles": "HP LaserJet M111a/w, M141a/w"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W1500A | Marca: Hp | Detalle presea: Toner HP 150A Black LaserJet Toner | Modelo/Serie: 150A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 975 | Impresoras Compatibles: HP LaserJet M111a/w, M141a/w"
+}

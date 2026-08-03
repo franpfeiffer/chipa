@@ -1,0 +1,8 @@
+{
+  "sku": "100-100000065BOX",
+  "fuente": "amd.com",
+  "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html",
+  "verificado": true,
+  "fecha_captura": "2026-07-20",
+  "texto_extraido": "AMD Ryzen 5 5600X Desktop Processor. Model: 100-100000065BOX. # of CPU Cores: 6. # of Threads: 12. Base Clock: 3.7GHz. Max Boost Clock: Up to 4.6GHz. Total L3 Cache: 32MB. Default TDP: 65W. CPU Socket: AM4. System Memory Type: DDR4. Max Memory Speed: 3200MHz (DDR4-3200). Integrated Graphics: No (Discrete Graphics Card Required)."
+}

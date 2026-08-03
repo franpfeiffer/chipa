@@ -1,0 +1,18 @@
+{
+  "sku": "CZ106AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ106AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 662XL Color",
+    "Modelo/Serie": "662 XL",
+    "Color": "Tricolor",
+    "Volumen (ml)": "8 ml",
+    "Rendimiento (Páginas Aprox.)": "300",
+    "Impresoras Compatibles": "HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ106AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 662XL Color | Modelo/Serie: 662 XL | Color: Tricolor | Volumen (ml): 8 ml | Rendimiento (Páginas Aprox.): 300 | Impresoras Compatibles: HP DJ IA 1515, 2515, 2545, 3515, 3545, 4645."
+}

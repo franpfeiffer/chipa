@@ -1,0 +1,25 @@
+{
+  "sku": "A4GZ2LA",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "A4GZ2LA",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "NB HP Laptop i3-1215 HD 14 8GB/512 W11h",
+    "Procesador": "Intel Core i3-1215U",
+    "Tamaño De Pantalla": "14''",
+    "Resolucion": "HD (1920 x 1080)",
+    "Memoria Ram": "8 GB DDR4-3200 MHz",
+    "Slots De Memoria": "Mem Soldada",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "16 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "Intel UHD"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: A4GZ2LA | Marca: HP | Linea: NOTEBOOKS CONSUMO | Detalles: NB HP Laptop i3-1215 HD 14 8GB/512 W11h | Procesador: Intel Core i3-1215U | Tamaño De Pantalla: 14'' | Resolucion: HD (1920 x 1080) | Memoria Ram: 8 GB DDR4-3200 MHz | Slots De Memoria: Mem Soldada | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 16 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: Intel UHD"
+}

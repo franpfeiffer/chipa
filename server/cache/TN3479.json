@@ -1,0 +1,18 @@
+{
+  "sku": "TN3479",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "TN3479",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de Toner Super Alto rendimiento Negro",
+    "Modelo/Serie": "TN-3479",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "12.000",
+    "Impresoras Compatibles": "Brother HL-L5100DN, MFC-L5900DW/L6900DW"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: TN3479 | Marca: N/D | Detalle presea: Cartucho de Toner Super Alto rendimiento Negro | Modelo/Serie: TN-3479 | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 12.000 | Impresoras Compatibles: Brother HL-L5100DN, MFC-L5900DW/L6900DW"
+}

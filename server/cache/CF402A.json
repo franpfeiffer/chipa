@@ -1,0 +1,18 @@
+{
+  "sku": "CF402A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF402A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 201A Amarillo",
+    "Modelo/Serie": "201A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.330",
+    "Impresoras Compatibles": "HP LJ Pro M252dw, M277dw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF402A | Marca: Hp | Detalle presea: Tóner HP 201A Amarillo | Modelo/Serie: 201A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.330 | Impresoras Compatibles: HP LJ Pro M252dw, M277dw"
+}

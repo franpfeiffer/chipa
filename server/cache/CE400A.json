@@ -1,0 +1,18 @@
+{
+  "sku": "CE400A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE400A",
+    "Marca": "N/D",
+    "Detalle presea": "Cartucho de toner 507A Negro LaserJet",
+    "Modelo/Serie": "507A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "5.500",
+    "Impresoras Compatibles": "HP LJ Ent M570, M575"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE400A | Marca: N/D | Detalle presea: Cartucho de toner 507A Negro LaserJet | Modelo/Serie: 507A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 5.500 | Impresoras Compatibles: HP LJ Ent M570, M575"
+}

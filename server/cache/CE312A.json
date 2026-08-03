@@ -1,0 +1,18 @@
+{
+  "sku": "CE312A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CE312A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 126A Amarillo",
+    "Modelo/Serie": "126A",
+    "Color": "Amarillo",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP LJ Pro CP1025"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CE312A | Marca: Hp | Detalle presea: Tóner HP 126A Amarillo | Modelo/Serie: 126A | Color: Amarillo | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP LJ Pro CP1025"
+}

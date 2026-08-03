@@ -1,0 +1,18 @@
+{
+  "sku": "CZ637AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CZ637AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 46 Negro",
+    "Modelo/Serie": "122 Estándar",
+    "Color": "Tricolor",
+    "Volumen (ml)": "26 ml",
+    "Rendimiento (Páginas Aprox.)": "1500",
+    "Impresoras Compatibles": "HP DJ 1000, 2000, 3050, 3515, 3516, 4640."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CZ637AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 46 Negro | Modelo/Serie: 122 Estándar | Color: Tricolor | Volumen (ml): 26 ml | Rendimiento (Páginas Aprox.): 1500 | Impresoras Compatibles: HP DJ 1000, 2000, 3050, 3515, 3516, 4640."
+}

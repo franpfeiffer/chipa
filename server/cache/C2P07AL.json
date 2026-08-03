@@ -1,0 +1,18 @@
+{
+  "sku": "C2P07AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "C2P07AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 62XL Color",
+    "Modelo/Serie": "62 XL",
+    "Color": "Tricolor",
+    "Volumen (ml)": "11,50 ml",
+    "Rendimiento (Páginas Aprox.)": "415",
+    "Impresoras Compatibles": "HP Envy 5640, 7640; HP OfficeJet 5740, 8040, etc."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: C2P07AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 62XL Color | Modelo/Serie: 62 XL | Color: Tricolor | Volumen (ml): 11,50 ml | Rendimiento (Páginas Aprox.): 415 | Impresoras Compatibles: HP Envy 5640, 7640; HP OfficeJet 5740, 8040, etc."
+}

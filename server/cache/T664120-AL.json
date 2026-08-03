@@ -1,0 +1,18 @@
+{
+  "sku": "T664120-AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "T664120-AL",
+    "Marca": "Epson",
+    "Detalle presea": "Botella de Tinta EPSON 664 Negro",
+    "Modelo/Serie": "664",
+    "Color": "Negro",
+    "Volumen (ml)": "70 ml",
+    "Rendimiento (Páginas Aprox.)": "4.000",
+    "Impresoras Compatibles": "L120, L200, L355, L555, L310, etc."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: T664120-AL | Marca: Epson | Detalle presea: Botella de Tinta EPSON 664 Negro | Modelo/Serie: 664 | Color: Negro | Volumen (ml): 70 ml | Rendimiento (Páginas Aprox.): 4.000 | Impresoras Compatibles: L120, L200, L355, L555, L310, etc."
+}

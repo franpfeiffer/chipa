@@ -1,0 +1,25 @@
+{
+  "sku": "83DG00DUAR",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "83DG00DUAR",
+    "Marca": "LENOVO",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "Not lenovo Legion 5 16IRX9 I7 16GB 512GB RTX4060",
+    "Procesador": "Intel Core i7-14700HX",
+    "Tamaño De Pantalla": "16''",
+    "Resolucion": "WQXGA (2560 x 1600)",
+    "Memoria Ram": "16 GB DDR5-5600 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "64 GB",
+    "Almacenamiento": "512 GB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 83DG00DUAR | Marca: LENOVO | Linea: NOTEBOOKS CONSUMO | Detalles: Not lenovo Legion 5 16IRX9 I7 16GB 512GB RTX4060 | Procesador: Intel Core i7-14700HX | Tamaño De Pantalla: 16'' | Resolucion: WQXGA (2560 x 1600) | Memoria Ram: 16 GB DDR5-5600 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 64 GB | Almacenamiento: 512 GB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: NVIDIA GeForce RTX 4060 Laptop GPU"
+}

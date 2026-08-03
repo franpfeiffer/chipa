@@ -1,0 +1,18 @@
+{
+  "sku": "W1105A",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "W1105A",
+    "Marca": "Hp",
+    "Detalle presea": "Tóner HP 105A Negro",
+    "Modelo/Serie": "105A",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.000",
+    "Impresoras Compatibles": "HP Laser 107a/w, MFP 135a/w, 137fnw"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: W1105A | Marca: Hp | Detalle presea: Tóner HP 105A Negro | Modelo/Serie: 105A | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.000 | Impresoras Compatibles: HP Laser 107a/w, MFP 135a/w, 137fnw"
+}

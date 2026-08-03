@@ -1,0 +1,18 @@
+{
+  "sku": "CF289X",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CF289X",
+    "Marca": "Hp",
+    "Detalle presea": "Toner HP 89X Black LaserJet",
+    "Modelo/Serie": "89X",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "10.000",
+    "Impresoras Compatibles": "HP LJ Ent M507/M528"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CF289X | Marca: Hp | Detalle presea: Toner HP 89X Black LaserJet | Modelo/Serie: 89X | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 10.000 | Impresoras Compatibles: HP LJ Ent M507/M528"
+}

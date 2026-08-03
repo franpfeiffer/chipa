@@ -1,0 +1,18 @@
+{
+  "sku": "CH562HL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "CH562HL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 122 Color",
+    "Modelo/Serie": "122 Estándar",
+    "Color": "Tricolor",
+    "Volumen (ml)": "1,5 ml",
+    "Rendimiento (Páginas Aprox.)": "100",
+    "Impresoras Compatibles": "HP DJ 1000, 1050, 2050, 3050."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: CH562HL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 122 Color | Modelo/Serie: 122 Estándar | Color: Tricolor | Volumen (ml): 1,5 ml | Rendimiento (Páginas Aprox.): 100 | Impresoras Compatibles: HP DJ 1000, 1050, 2050, 3050."
+}

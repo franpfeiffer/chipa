@@ -1,0 +1,25 @@
+{
+  "sku": "A14LMLA",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "notebooks",
+  "atributos": {
+    "SKU": "A14LMLA",
+    "Marca": "HP",
+    "Linea": "NOTEBOOKS CONSUMO",
+    "Detalles": "NB HP Victus R5-8645 15 16GB/1TB RTX3050 W11h",
+    "Procesador": "AMD Ryzen 5 8645HS",
+    "Tamaño De Pantalla": "15.6\"",
+    "Resolucion": "FHD (1920 x 1080)",
+    "Memoria Ram": "16 GB DDR5-5600 MHz",
+    "Slots De Memoria": "2 SODIMM",
+    "Slots Memoria Disponibles": "0",
+    "Memoria Maxima Soportada": "32 GB",
+    "Almacenamiento": "1TB",
+    "Tipo De Almacenamiento": "(SSD) PCIe NVMe",
+    "Sistema Operativo": "Windows 11 Home",
+    "Placa De Video": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: A14LMLA | Marca: HP | Linea: NOTEBOOKS CONSUMO | Detalles: NB HP Victus R5-8645 15 16GB/1TB RTX3050 W11h | Procesador: AMD Ryzen 5 8645HS | Tamaño De Pantalla: 15.6\" | Resolucion: FHD (1920 x 1080) | Memoria Ram: 16 GB DDR5-5600 MHz | Slots De Memoria: 2 SODIMM | Slots Memoria Disponibles: 0 | Memoria Maxima Soportada: 32 GB | Almacenamiento: 1TB | Tipo De Almacenamiento: (SSD) PCIe NVMe | Sistema Operativo: Windows 11 Home | Placa De Video: NVIDIA GeForce RTX 3050 Laptop GPU"
+}

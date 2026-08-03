@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "memorias flash",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SKU",
+    "Marca",
+    "Modelo",
+    "Factor de Forma",
+    "Capacidad",
+    "Clasificación de Velocidad",
+    "Velocidad de Lectura",
+    "Velocidad de Escritura",
+    "Adaptador Incluido"
+  ],
+  "properties": {
+    "SKU": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Marca": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Modelo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Factor de Forma": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Capacidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Clasificación de Velocidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad de Lectura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Velocidad de Escritura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Adaptador Incluido": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

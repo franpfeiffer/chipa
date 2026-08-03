@@ -1,0 +1,18 @@
+{
+  "sku": "3YM78AL",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "3YM78AL",
+    "Marca": "Hp",
+    "Detalle presea": "Cartucho de Tinta HP 667 Color",
+    "Modelo/Serie": "667 Estándar",
+    "Color": "Color",
+    "Volumen (ml)": "2 ml",
+    "Rendimiento (Páginas Aprox.)": "100",
+    "Impresoras Compatibles": "HP DJ IA 1200, 2300, 2700, 4100, 6000, 6400 series."
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: 3YM78AL | Marca: Hp | Detalle presea: Cartucho de Tinta HP 667 Color | Modelo/Serie: 667 Estándar | Color: Color | Volumen (ml): 2 ml | Rendimiento (Páginas Aprox.): 100 | Impresoras Compatibles: HP DJ IA 1200, 2300, 2700, 4100, 6000, 6400 series."
+}

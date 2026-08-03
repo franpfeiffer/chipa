@@ -1,0 +1,18 @@
+{
+  "sku": "PD-219",
+  "fuente": "base_interna_empresa",
+  "url": "",
+  "verificado": true,
+  "categoria": "insumos",
+  "atributos": {
+    "SKU": "PD-219",
+    "Marca": "N/D",
+    "Detalle presea": "Tóner PANTUM PD-219 Negro",
+    "Modelo/Serie": "PD-219",
+    "Color": "Negro",
+    "Volumen (ml)": "N/D",
+    "Rendimiento (Páginas Aprox.)": "1.600",
+    "Impresoras Compatibles": "Pantum P2500W, M6500W"
+  },
+  "texto_extraido": "PRODUCTO VERIFICADO (base interna de la empresa). SKU: PD-219 | Marca: N/D | Detalle presea: Tóner PANTUM PD-219 Negro | Modelo/Serie: PD-219 | Color: Negro | Volumen (ml): N/D | Rendimiento (Páginas Aprox.): 1.600 | Impresoras Compatibles: Pantum P2500W, M6500W"
+}
