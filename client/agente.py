@@ -8,6 +8,7 @@ de maquina (notebook -> DGX Spark) = cambiar OLLAMA_HOST. Nada mas.
 """
 
 import asyncio
+import contextlib
 import json
 import os
 from pathlib import Path
@@ -26,6 +27,8 @@ THINK_MODE = os.environ.get("DEMO_THINK", "0").lower()
 NUM_CTX = int(os.environ.get("DEMO_CTX", "16384"))
 SERVER = str(Path(__file__).parent.parent / "server" / "mcp_server.py")
 MAX_PASOS = 16
+# PRESEA_MCP_URL: si esta, suma las tools de server/presea_bridge.py (ej http://127.0.0.1:8765/mcp)
+PRESEA_URL = os.environ.get("PRESEA_MCP_URL")
 
 OPCIONES = {
     "temperature": 0.2,   # extraccion de datos: obediencia > creatividad
@@ -72,7 +75,9 @@ turno. Prohibido responder "voy a buscar" o "vamos a comenzar" sin ejecutar \
 la busqueda.
 10. Cuando razones internamente, se breve y concreto: unas pocas lineas, \
 sin repetir informacion que ya tenes.
-11. Responde siempre en espanol."""
+11. Responde siempre en espanol.
+12. Datos de Presea (transportistas, remitos, clientes) salen SOLO de las \
+tools presea_*. Si Presea no responde, decilo: jamas los completes de memoria."""
 
 
 def _mcp_tools_a_ollama(tools) -> list[dict]:
@@ -99,8 +104,17 @@ def _resultado_a_texto(res) -> str:
 
 async def correr_agente(mensajes: list[dict], verbose: bool = True) -> str:
     """Ejecuta el loop modelo<->tools y devuelve la respuesta final del modelo."""
-    async with Client(SERVER) as mcp:
+    presea_ctx = (
+        Client(PRESEA_URL, auth=os.environ["PRESEA_MCP_TOKEN"])
+        if PRESEA_URL else contextlib.nullcontext()
+    )
+    async with Client(SERVER) as mcp, presea_ctx as presea:
         tools_mcp = await mcp.list_tools()
+        destino = {t.name: mcp for t in tools_mcp}
+        if presea:
+            tools_presea = await presea.list_tools()
+            destino |= {t.name: presea for t in tools_presea}
+            tools_mcp += tools_presea
         tools_ollama = _mcp_tools_a_ollama(tools_mcp)
         msgs = [{"role": "system", "content": SYSTEM}] + mensajes
 
@@ -136,7 +150,7 @@ async def correr_agente(mensajes: list[dict], verbose: bool = True) -> str:
                 else:
                     print(f"   \u2699 consultando {nombre}...")
                 try:
-                    res = await mcp.call_tool(nombre, args)
+                    res = await destino.get(nombre, mcp).call_tool(nombre, args)
                     salida = _resultado_a_texto(res)
                 except Exception as e:
                     salida = json.dumps({"error": str(e)})
